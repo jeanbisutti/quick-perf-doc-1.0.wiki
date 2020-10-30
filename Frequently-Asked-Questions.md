@@ -11,7 +11,7 @@ Check that the test is a [QuickPerf test](QuickPerf-test).
 ## Global annotations are not executed
 Check that the class implementing `SpecifiableGlobalAnnotations` uses the `org.quickperf` package.
 
-💡 [What is a global annotation?](https://github.com/quick-perf/doc/wiki/QuickPerf#annotation-scopes)
+💡 [What is a global annotation?](QuickPerf#annotation-scopes)
 
 ## _org.openjdk.jmc:flightrecorder.rules.jdk:pom:7.0.0_ not found
 :point_right: <b>Maven</b>
