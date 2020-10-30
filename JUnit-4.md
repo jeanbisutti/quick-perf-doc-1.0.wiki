@@ -41,7 +41,7 @@ In addition to the dependency mentioned in the [QuickPerfJUnitRunner](#QuickPerf
 <dependency>
   <groupId>org.quickperf</groupId>
   <artifactId>quick-perf-sql-annotations</artifactId>
-  <version>1.0.0-RC7</version>
+  <version>1.0.0</version>
   <scope>test</scope>
 </dependency>
 ```
