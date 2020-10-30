@@ -6,7 +6,7 @@ If you don't find the answer to your question, please explore the documentation 
 # General
 
 ## QuickPerf annotations are not executed
-Check that the test is a [QuickPerf test](https://github.com/quick-perf/doc/wiki/QuickPerf-test).
+Check that the test is a [QuickPerf test](QuickPerf-test).
 
 ## Global annotations are not executed
 Check that the class implementing `SpecifiableGlobalAnnotations` uses the `org.quickperf` package.
