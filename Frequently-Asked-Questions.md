@@ -5,16 +5,15 @@ If you don't find the answer to your question, please explore the documentation 
 
 # General
 
-**QuickPerf annotations are not executed** <details>
+## QuickPerf annotations are not executed
 Check that the test is a [QuickPerf test](https://github.com/quick-perf/doc/wiki/QuickPerf-test).
-</details>
 
-**Global annotations are not executed** <details>
+## Global annotations are not executed
 Check that the class implementing `SpecifiableGlobalAnnotations` uses the `org.quickperf` package.
-</details>
 
-**_org.openjdk.jmc:flightrecorder.rules.jdk:pom:7.0.0_ not found**
-<details>
+💡 [What is a global annotation?](https://github.com/quick-perf/doc/wiki/QuickPerf#annotation-scopes)
+
+## _org.openjdk.jmc:flightrecorder.rules.jdk:pom:7.0.0_ not found
 :point_right: <b>Maven</b>
 
 The error message contains `Failure to find org.openjdk.jmc:flightrecorder.rules.jdk:pom:7.0.0 in`.
@@ -44,9 +43,6 @@ repositories {
 	maven { url 'https://adoptopenjdk.jfrog.io/adoptopenjdk/jmc-libs' }
 } 
 ```
-</details>
-
-
 
 # JVM
 

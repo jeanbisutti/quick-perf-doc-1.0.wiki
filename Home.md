@@ -1,1 +1,1 @@
-Welcome to the quick-perf-doc-1.0 wiki!
+📙 **[QuickPerf documentation](https://github.com/quick-perf/doc/wiki/QuickPerf)**

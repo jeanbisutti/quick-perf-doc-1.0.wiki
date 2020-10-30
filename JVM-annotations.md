@@ -297,16 +297,32 @@ With the following annotations, the JVM is profiled with the [JDK Flight Recorde
 The profiling content is saved in a _.jfr_ file.
 
 ⚠️ JFR profiling works with 
-* Oracle JDK >= 1.7u40 
-* OpenJDK >= 11
-* [OpenJDK 8 with version >= 8u262](https://bugs.openjdk.java.net/browse/JDK-8239140)
+* OpenJDK JDK >= 11
+* OpenJDK JDK 8 with a version greater than u262/u272 (following vendors) <br>
+  👉 Article from Marcus Hirt giving details: http://hirt.se/blog/?p=1235
+* Oracle JDK >= 1.7u40
+
 
 ## @ProfileJvm
 To profile the JVM with the [JDK Flight Recorder](https://en.wikipedia.org/wiki/JDK_Flight_Recorder) (JFR).<br>
 
-The console displays the path to the recording file. You can open this file with Java Mission Control.
+The console displays the path to the recording file. You can open this file with JDK Mission Control.
 
  @ProfileJvm also displays some JVM profiling data (GC times, heap allocation estimation, exception numbers, ...) in standard output.
+
+### :bulb: Where to find Java Mission Control (JMC)?
+
+There are several ways to get JMC:
+* A _jmc_ executable is available in the _bin_ folder of some Oracle JDK (10   >= version >= 1.7u40)
+* With [Oracle](https://jdk.java.net/jmc/)
+* With Azul [Zulu Mission Control](https://www.azul.com/products/zulu-mission-control/)
+* With [Liberica Mission Control](http://www.google.com/search?q=Download+Liberica+Mission+Control)
+* With Red Hat,
+```
+ yum install rh-jmc
+```
+
+* The last JMC release can be found [here (AdoptOpenJDK)](https://adoptopenjdk.net/jmc.html) 
 
 ### :mag_right: Example
 ```
@@ -346,19 +362,6 @@ Where to find Java Mission Control? 👉 https://tinyurl.com/find-jmc
 		Supports: On-Chip FPU, Virtual Mode Extensions, Debugging Extensions, Page Size Extensions, Time Stamp Counter, Model Specific Registers, Physical Address Extension, Machine Check Exceptions, CMPXCHG8B Instruction, On-Chip APIC, Fast System Call, Memory Type Range Registers, Page Global Enable, Machine Check Architecture, Conditional Mov Instruction, Page Attribute Table, 36-bit Page Size Extension, CLFLUSH Instruction, Debug Trace Store feature, ACPI registers in MSR space, Intel Architecture MMX Technology, Fast Float Point Save and Restore, Streaming SIMD extensions, Streaming SIMD extensions 2, Self-Snoop, Hyper Threading, Thermal Monitor, Streaming SIMD Extensions 3, PCLMULQDQ, 64-bit DS Area, Enhanced Intel SpeedStep technology, Thermal Monitor 2, Supplemental Streaming SIMD Extensions 3, Fused Multiply-Add, CMPXCHG16B, xTPR Update Control, Perfmon and Debug Capability, Process-context identifiers, Streaming SIMD extensions 4.1, Streaming SIMD extensions 4.2, MOVBE, Popcount instruction, AESNI, XSAVE, OSXSAVE, AVX, F16C, LAHF/SAHF instruction support, Advanced Bit Manipulations: LZCNT, SYSCALL/SYSRET, Execute Disable Bit, RDTSCP, Intel 64 Architecture, Invariant TSC
 ------------------------------------------------------------------------------
 ```
-
-### :bulb: Where to find Java Mission Control (JMC)?
-
-There are several ways to get JMC:
-* A _jmc_ executable is available in the _bin_ folder of some Oracle JDK (10   >= version >= 1.7u40)
-* With [Oracle](https://jdk.java.net/jmc/)
-* With Azul [Zulu Mission Control](https://www.azul.com/products/zulu-mission-control/)
-* With [Liberica Mission Control](http://www.google.com/search?q=Download+Liberica+Mission+Control)
-* With Red Hat,
-```
- yum install rh-jmc
-```
-* The last JMC release can be found [here (AdoptOpenJDK)](https://adoptopenjdk.net/jmc.html) 
 
 ## @ExpectNoJvmIssue
 

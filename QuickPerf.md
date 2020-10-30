@@ -2,11 +2,7 @@
 <img src="https://pbs.twimg.com/profile_banners/926219963333038086/1518645789" alt="QuickPerf"/>
 </div><br>
 
-<div align="center">
-
->***QuickPerf is a testing library for Java to quickly evaluate and improve some performance properties.***
-
-</div>
+><h3>QuickPerf is a testing library for Java to quickly evaluate and improve some performance-related properties</h3>
 
 ---
 <p align="center">
@@ -67,7 +63,7 @@ QuickPerf works with a JDK 1.7+.<br>
 ## Use QuickPerf features
 ### Annotation scopes
 An annotation can have three scopes: **global**, **class**, **method**
-<details>
+<details open>
 <summary>Scope definitions</summary>
 
 * **Global scope** <br>
@@ -90,7 +86,7 @@ Be aware that if the method is a test factory (for dynamic test creation), the a
 <table>
  <tr>
     <td align="center"><h3><a href="https://github.com/quick-perf/doc/wiki/JVM-annotations">JVM</a></h3><i>Heap allocation, profiling, ...</i></td>
-    <td align="center"><h3><a href="https://github.com/quick-perf/doc/wiki/JVM-annotations">SQL</a></h3><i>N+1 select, JDBC batching disabled, ...</i></td>
+    <td align="center"><h3><a href="https://github.com/quick-perf/doc/wiki/SQL-annotations">SQL</a></h3><i>N+1 select, JDBC batching disabled, ...</i></td>
     <td align="center"><h3><a href="https://github.com/quick-perf/doc/wiki/core-annotations">Core</a></h3><i>Execution time, debugging, ...</i></td>
  </tr>
 </table>
