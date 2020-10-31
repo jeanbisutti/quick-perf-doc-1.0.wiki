@@ -38,7 +38,7 @@ You can use the [core](Core-annotations) and [JVM](JVM-annotations) annotations 
 
 Want to use [SQL annotations](SQL-annotations) with Spring5? Please read [this](Spring#spring-and-junit-5).
 
-Quickperf supports JUnit5 [Dynamic Tests](Dynamic-Tests.md), be sure to read the doc before using them.
+Quickperf supports JUnit5 [Dynamic Tests](Dynamic-Tests), be sure to read the doc before using them.
 
 QuickPerf / JUnit 5 project examples:
 * [jvm-junit5](https://github.com/quick-perf/quickperf-examples/tree/master/jvm-junit5)
