@@ -74,7 +74,7 @@ To configure global scope annotations, create a class implementing `SpecifiableG
 The annotation is on the test class. It overrides the configuration of the same annotation with global scope.
 * **Test method scope** <br>
 The annotation is on the test method. It overrides the configuration of the same annotation with test class and global scopes.
-Be aware that if the method is a test factory (for dynamic test creation), the annotation will apply to all tests created by the test factory method, see [Dynamic tests](Dynamic-Tests.md)
+Be aware that if the method is a test factory (for dynamic test creation), the annotation will apply to all tests created by the test factory method, see [Dynamic tests](Dynamic-Tests)
 
 </details>
 <br/>
