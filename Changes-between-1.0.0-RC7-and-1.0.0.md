@@ -20,6 +20,7 @@
 
 ## SQL
 * Add automatic configuration advice: when something is not well configured to have working SQL annotations, QuickPerf displays configuration advice on the console @jeanbisutti
+* Add Spring Boot 1 and Spring Boot 2 starters to ease configuration
 * Add ExpectJdbcQueryExecution and ExpectMaxJdbcQueryExecution annotations
 * Add DisableStatements and EnableStatements annotations @jeanbisutti
 * Add suggestion to enable JDBC batching with Hibernate or Spring Boot @MrSnix & @jeanbisutti 
