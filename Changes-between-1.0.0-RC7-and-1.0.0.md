@@ -36,6 +36,7 @@
 
 ## SQL
 * @DisableQueriesWithoutBindParameters: add tests and fix them for SQL statements containing between, update, insert, like and for nested statements @MohamedKaraga
+* Add suggestion to enable JDBC batching with Hibernate or Spring Boot @MrSnix & @jeanbisutti 
 
 #  ⚠️ Breaking changes
 ## Core
@@ -50,3 +51,4 @@
 @MohamedKaraga <br>
 @FTarfasse <br>
 @kanedafromparis <br>
+@MrSnix <br>
