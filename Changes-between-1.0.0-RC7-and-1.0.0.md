@@ -16,7 +16,7 @@
 * Display JVM info in the error report when QuickPerf can't enable JFR profiling @jeanbisutti
 * Fix wording: Java Mission Control replaced with JDK Mission Control @jeanbisutti
 * Bump JMC from 7.0.0 to 7.1.1 @jeanbisutti
-* Add heap allocation test for JUnit 4.5 @jeanbisutti
+* Add heap allocation non-regression test for JUnit 4.5 @jeanbisutti
 
 ## SQL
 * Add automatic configuration advice: when something is not well configured to have working SQL annotations, QuickPerf displays configuration advice on the console @jeanbisutti
@@ -25,6 +25,9 @@
 * Add suggestion to enable JDBC batching with Hibernate or Spring Boot @MrSnix & @jeanbisutti 
 * Add Javadoc to SQL annotations @FTarfasse
 * Add comment element to EnableQueriesWithoutBindParameters annotation @jeanbisutti
+* Provide Hibernate / Testcontainers / QuickPerf example @kanedafromparis [See example repository](https://github.com/quick-perf/quickperf-examples)
+* Provide Spring boot / Testcontainers / QuickPerf example @kanedafromparis [See example repository](https://github.com/quick-perf/quickperf-examples)
+* Add non regression tests with PostgreSQL and MariaDB with the help of Testcontainers @jeanbisutti
  
 ## JUnit 5
 * Add support for dynamic tests @loicmathieu 
