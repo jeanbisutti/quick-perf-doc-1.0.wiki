@@ -28,6 +28,9 @@
 ## JUnit 5
 * Add support for dynamic tests @loicmathieu 
 
+## JUnit 5 & JVM
+* Execute only once @BeforeEach and @AfterEach code (from the JVM executing the test method)
+
 ## Build
 * Add JDK 15 build @jeanbisutti
 * Ability to deploy with a release profile without having to install with default profile previously @hboutemy
