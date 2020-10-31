@@ -49,6 +49,9 @@
 ## Core
 * Remove microSeconds and nanoSeconds elements from ExpectMaxExecutionTime annotation @loicmathieu & @jeanbisutti 
 
+## SQL
+* Remove DisableCrossJoin and EnableCrossJoin annotations because modern databases replace the cross join @jeanbisutti
+
 ## JUnit 4
 * JUnit 4 dependency has now to be provided @jeanbisutti 
 
