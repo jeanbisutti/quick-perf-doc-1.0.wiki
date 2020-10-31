@@ -20,6 +20,7 @@
 
 ## SQL
 * Add automatic configuration advice: when something is not well configured to have working SQL annotations, QuickPerf displays configuration advice on the console @jeanbisutti
+* Add suggestion to enable JDBC batching with Hibernate or Spring Boot @MrSnix & @jeanbisutti 
 * Add Javadoc to SQL annotations @FTarfasse
 * Add comment element to EnableQueriesWithoutBindParameters annotation @jeanbisutti
  
@@ -37,7 +38,7 @@
 
 ## SQL
 * @DisableQueriesWithoutBindParameters: add tests and fix them for SQL statements containing between, update, insert, like and for nested statements @MohamedKaraga
-* Add suggestion to enable JDBC batching with Hibernate or Spring Boot @MrSnix & @jeanbisutti 
+* Fix ClassCastException when execute method is called on Statement @jeanbisutti 
 
 #  ⚠️ Breaking changes
 ## Core
