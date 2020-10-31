@@ -62,6 +62,16 @@
 ## Core
 * Remove microSeconds and nanoSeconds elements from ExpectMaxExecutionTime annotation @loicmathieu & @jeanbisutti 
 
+## JVM
+* To be able to use the ProfileJvm and ExpectNoJvmIssue annotations, the following dependency has to be added:
+```xml
+<dependency>
+   <groupId>org.quickperf</groupId>
+   <artifactId>quick-perf-jfr-annotations</artifactId>
+   <version>1.0.0</version>
+</dependency>
+```
+
 ## SQL
 * Set default value from zero to one for ExpectSelect, ExpectInsert, ExpectUpdate, ExpectDelete, ExpectUpdatedColumn, and ExpectSelectedColumn annotations @jeanbisutti
 * Remove DisableCrossJoin and EnableCrossJoin annotations because modern databases replace the cross join @jeanbisutti
