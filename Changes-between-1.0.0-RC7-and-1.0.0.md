@@ -29,10 +29,9 @@
 * Add support for dynamic tests @loicmathieu 
 
 ## Build
+* Add JDK 15 build @jeanbisutti
 * Ability to deploy with a release profile without having to install with default profile previously @hboutemy
-* Add JDK 15 build @jeanbisutti  
-
-
+  
 # 🐛 Bug fixes
 
 ## JVM
