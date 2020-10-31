@@ -16,6 +16,7 @@
 * Display JVM info in the error report when QuickPerf can't enable JFR profiling @jeanbisutti
 * Fix wording: Java Mission Control replaced with JDK Mission Control @jeanbisutti
 * Bump JMC from 7.0.0 to 7.1.1 @jeanbisutti
+* Add heap allocation test for JUnit 4.5 @jeanbisutti
 
 ## SQL
 * Add Javadoc to SQL annotations @FTarfasse
@@ -30,6 +31,7 @@
 # 🐛 Bug fixes
 
 ## JVM
+* Fix heap allocation measure for JUnit 4.13 and JUnit 4.13.1 @jeanbisutti 
 
 ## SQL
 * @DisableQueriesWithoutBindParameters: add tests and fix them for SQL statements containing between, update, insert, like and for nested statements @MohamedKaraga
@@ -38,6 +40,8 @@
 ## Core
 * Remove microSeconds and nanoSeconds elements from ExpectMaxExecutionTime annotation @jeanbisutti 
 
+## JUnit 4
+* JUnit 4 dependency has now to be provided @jeanbisutti 
 
 # 👍 Contributors
 @jeanbisutti <br>
