@@ -10,7 +10,6 @@
 * Add Javadoc to core annotations @FTarfasse
 * When an unexpected QuickPerf exception happens, display a link on the console to create a pre-filled Github issue @jeanbisutti
 
-
 ## JVM
 * Add Javadoc to JVM annotations @FTarfasse
 * Ability to enable JDK Flight Recording with OpenJDK JDK 8 @jeanbisutti
@@ -36,6 +35,8 @@
 * @DisableQueriesWithoutBindParameters: add tests and fix them for SQL statements containing between, update, insert, like and for nested statements @MohamedKaraga
 
 #  ⚠️ Breaking changes
+## Core
+* Remove microSeconds and nanoSeconds elements from ExpectMaxExecutionTime annotation @jeanbisutti 
 
 
 # 👍 Contributors
