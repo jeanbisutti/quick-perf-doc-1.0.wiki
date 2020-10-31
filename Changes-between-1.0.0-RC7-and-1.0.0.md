@@ -39,6 +39,7 @@
 ## SQL
 * @DisableQueriesWithoutBindParameters: add tests and fix them for SQL statements containing between, update, insert, like and for nested statements @MohamedKaraga
 * Fix ClassCastException when execute method is called on Statement @jeanbisutti 
+* in a Spring application SQL requests might not be intercepted _(bug found with https://github.com/jeanbisutti/tutorials/tree/master/jhipster/jhipster-microservice/dealer-app_) @jeanbisutti 
 
 #  ⚠️ Breaking changes
 ## Core
