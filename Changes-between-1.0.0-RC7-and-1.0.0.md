@@ -20,7 +20,8 @@
 
 ## SQL
 * Add Javadoc to SQL annotations @FTarfasse
-
+* Add comment element to EnableQueriesWithoutBindParameters annotation @jeanbisutti
+ 
 ## JUnit 5
 
 ## Build
