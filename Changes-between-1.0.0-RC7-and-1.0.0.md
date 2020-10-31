@@ -4,15 +4,18 @@
 # 🚀 New features and improvements
 
 ## Core
+* When an unexpected QuickPerf exception happens, display a link on the console to create a pre-filled Github issue @jeanbisutti
 
 
 ## JVM
+* Fix wording: Java Mission Control replaced with JDK Mission Control @jeanbisutti
 
 ## SQL
 
 ## JUnit 5
 
 ## Build
+* Ability to deploy with a release profile without having to install with default profile previously @hboutemy
 * Add JDK 15 build @jeanbisutti  
 
 
@@ -21,9 +24,12 @@
 ## JVM
 
 ## SQL
+* @DisableQueriesWithoutBindParameters: add tests and fix them for SQL statements containing between, update, insert, like and for nested statements @MohamedKaraga
 
 #  ⚠️ Breaking changes
 
 
 # 👍 Contributors
-@jeanbisutti
+@jeanbisutti <br>
+@hboutemy <br>
+@MohamedKaraga <br>
