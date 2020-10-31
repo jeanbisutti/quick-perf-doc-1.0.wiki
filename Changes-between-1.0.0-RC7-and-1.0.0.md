@@ -26,6 +26,7 @@
 * Add DisableStatements and EnableStatements annotations @jeanbisutti
 * Add ExpectMaxInsert annotation @MrSnix
 * Add ExpectMaxDelete annotation @navkumar258
+* Add ExpectMaxUpdate annotation @FTarfasse
 * Add suggestion to enable JDBC batching with Hibernate or Spring Boot @MrSnix & @jeanbisutti 
 * The error report now contains the database exception and the executed SQL if an improper SQL is executed. @jeanbisutti 
 * Add Javadoc to SQL annotations @FTarfasse
