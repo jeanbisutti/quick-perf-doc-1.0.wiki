@@ -1,4 +1,4 @@
-⚠️ If you use Spring, please go [here](https://github.com/quick-perf/doc/wiki/Spring).
+⚠️ If you use Spring, please go [here](Spring).
 
 # 🚩 Table of contents
 [QuickPerfJUnitRunner](#QuickPerfJUnitRunner)<br>
@@ -19,9 +19,9 @@ To use it, you have to this dependency
   <scope>test</scope>
 </dependency>
 ```
-With this dependency, you have access to [core](https://github.com/quick-perf/doc/wiki/Core-annotations) and [JVM](https://github.com/quick-perf/doc/wiki/JVM-annotations) annotations.
+With this dependency, you have access to [core](Core-annotations) and [JVM](JVM-annotations) annotations.
 
-⚠️ If you use Gradle, please read [this](https://github.com/quick-perf/doc/wiki/Gradle-users).
+⚠️ If you use Gradle, please read [this](Gradle-users).
 
 *Java code example with QuickPerfSpringRunner*
 ```java
@@ -36,7 +36,7 @@ With this dependency, you have access to [core](https://github.com/quick-perf/do
 
 # SQL annotations
 
-In addition to the dependency mentioned in the [QuickPerfJUnitRunner](#QuickPerfJUnitRunner) part, you have to add the dependency below to can use [SQL annotations](https://github.com/quick-perf/doc/wiki/SQL-annotations).
+In addition to the dependency mentioned in the [QuickPerfJUnitRunner](#QuickPerfJUnitRunner) part, you have to add the dependency below to can use [SQL annotations](SQL-annotations).
 ```xml
 <dependency>
   <groupId>org.quickperf</groupId>
