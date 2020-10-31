@@ -24,6 +24,7 @@
 * Add Spring Boot 1 and Spring Boot 2 starters to ease configuration @jeanbisutti
 * Add ExpectJdbcQueryExecution and ExpectMaxJdbcQueryExecution annotations @jeanbisutti
 * Add DisableStatements and EnableStatements annotations @jeanbisutti
+* Add ExpectMaxInsert annotation @MrSnix
 * Add ExpectMaxDelete annotation @navkumar258
 * Add suggestion to enable JDBC batching with Hibernate or Spring Boot @MrSnix & @jeanbisutti 
 * The error report now contains the database exception and the executed SQL if an improper SQL is executed. @jeanbisutti 
