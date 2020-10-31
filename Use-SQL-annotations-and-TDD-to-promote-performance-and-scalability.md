@@ -158,7 +158,7 @@ The code should be modified to have only one select sent to the database and get
 
 # Evaluate several performance-related properties
 
-After, we could check other performance properties, as [the number of selected columns](https://github.com/quick-perf/doc/wiki/Why-limit-the-number-of-selected-columns): 
+After, we could check other performance properties, as [the number of selected columns](Why-limit-the-number-of-selected-columns): 
 
 ```java
 @QuickPerfTest
@@ -209,6 +209,6 @@ By assessing and fixing some performance properties, we can promote performance 
     
 If a functional property is broken during an iteration, you can temporarily disable the verification of the performance properties by adding _@FunctionalIteration_ on your test method. We try to do one thing at a time; that is to say, we fix the functional property, and after that, we check the performance properties.
 
-We could temporarily disable the [global performance checks](https://github.com/quick-perf/doc/wiki/SQL-annotations#configure-global-annotations) with the addition of @DisableGlobalAnnotations on the test method. _We have to explain why in the frame of a TDD workflow... Stay tuned!_
+We could temporarily disable the [global performance checks](SQL-annotations#configure-global-annotations) with the addition of @DisableGlobalAnnotations on the test method. _We have to explain why in the frame of a TDD workflow... Stay tuned!_
 
 # Conclusion

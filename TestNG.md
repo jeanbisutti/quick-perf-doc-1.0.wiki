@@ -8,4 +8,4 @@ Add the following dependency:
  </dependency>
 ```
 
-After that, you can use [core](https://github.com/quick-perf/doc/wiki/Core-annotations) and [JVM](https://github.com/quick-perf/doc/wiki/JVM-annotations) annotations.
+After that, you can use [core](Core-annotations) and [JVM](JVM-annotations) annotations.

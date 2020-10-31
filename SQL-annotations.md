@@ -11,7 +11,7 @@
 # How to promote performance with SQL annotations?
 To promote performance at the beginning of application development, we can
 * **Limit JDBC roundtrips**
-  * [***Detect N+1 selects***](https://github.com/quick-perf/doc/wiki/Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf) by using [@ExpectSelect](./@ExpectSelect), [@ExpectMaxSelect](./@ExpectMaxSelect) or [@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)<br> 
+  * [***Detect N+1 selects***](Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf) by using [@ExpectSelect](./@ExpectSelect), [@ExpectMaxSelect](./@ExpectMaxSelect) or [@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)<br> 
   * ***Detect JDBC batching disabled*** by using [@ExpectJdbcBatching](./@ExpectJdbcBatching)
   * ***Detect exactly same selects*** by using [@DisableExactlySameSelects](./@DisableExactlySameSelects)
 
@@ -19,7 +19,7 @@ To promote performance at the beginning of application development, we can
 
 * **Limit fetched data**
   * ***Detect too many selected*** columns by using [@ExpectSelectedColumn](./@ExpectSelectedColumn) or [@ExpectMaxSelectedColumn](./@ExpectMaxSelectedColumn)<br><br>
-***[Why limit the number of selected columns?](https://github.com/quick-perf/doc/wiki/Why-limit-the-number-of-selected-columns)***
+***[Why limit the number of selected columns?](Why-limit-the-number-of-selected-columns)***
 * **Reduce SQL queries execution time**
   * **Spot long queries** with [@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)
   * **Avoid SQL statements without bind parameters**, detect them by using [@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters)
@@ -31,8 +31,8 @@ To promote performance at the beginning of application development, we can
 
 # Quickstart
 ## Add configuration 
-### [Configuration for Spring (JUnit 4, JUnit 5, TestNG)](https://github.com/quick-perf/doc/wiki/Spring)
-### [Configuration for JUnit 4](https://github.com/quick-perf/doc/wiki/JUnit-4)
+### [Configuration for Spring (JUnit 4, JUnit 5, TestNG)](Spring)
+### [Configuration for JUnit 4](JUnit-4)
 
 ## Check the configuration
 To check that the configuration is properly done, you can try to add an annotation on a test method in order to make it fail. For example, add @ExpectSelect(0) on a test method that is supposed to send one or several selects to the database.
@@ -148,7 +148,7 @@ For example, QuickPerf displays the following message when an N+1 select is pres
 |[@DisplaySql](./@DisplaySql)                                | Displays SQL                             |
 |[@DisplaySqlOfTestMethodBody](./@DisplaySqlOfTestMethodBody)| Displays SQL executed in test method body|
 
-You can also use [@DisplayAppliedAnnotations](https://github.com/quick-perf/doc/wiki/Core-annotations#DisplayAppliedAnnotations) in debug activity.
+You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnnotations) in debug activity.
 
 ## Other
 
@@ -174,7 +174,7 @@ You can also use [@DisplayAppliedAnnotations](https://github.com/quick-perf/doc/
 
 ## Configure global annotations
 
-Annotations with a [*global scope*](https://github.com/quick-perf/doc/wiki/QuickPerf#annotation-scopes), also called *global annotations*, apply on each test.
+Annotations with a [*global scope*](QuickPerf#annotation-scopes), also called *global annotations*, apply on each test.
 
 Let's suppose that we add QuickPerf to an application having automatic tests. Configuring global annotations can allow us to detect some performance bottlenecks rapidly. 
 
@@ -245,7 +245,7 @@ You can use the following annotations to disable the [recommended global annotat
 |[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)                      |Cancels behavior of [@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                      |
 |[@ExpectJdbcBatching(batchSize=0)](./@ExpectJdbcBatching)                               |Cancels behavior of [@ExpectJdbcBatching](./@ExpectJdbcBatching)                                              |
 
-In the case where you are developing a new feature, perhaps with the help of *Test-Driven Development* (TDD), your test may fail because the business property is unrespected but also because some performance properties checked by global annotations are unrespected. In order to do one step at a time, you can _temporarily_ disable global annotations by applying [@FunctionalIteration](https://github.com/quick-perf/doc/wiki/core-annotations#disablequickperf) or [@DisableQuickPerf](https://github.com/quick-perf/doc/wiki/core-annotations#disablequickperf) or [@DisableGlobalAnnotations](https://github.com/quick-perf/doc/wiki/core-annotations#disableglobalannotations) at method level.
+In the case where you are developing a new feature, perhaps with the help of *Test-Driven Development* (TDD), your test may fail because the business property is unrespected but also because some performance properties checked by global annotations are unrespected. In order to do one step at a time, you can _temporarily_ disable global annotations by applying [@FunctionalIteration](core-annotations#disablequickperf) or [@DisableQuickPerf](core-annotations#disablequickperf) or [@DisableGlobalAnnotations](core-annotations#disableglobalannotations) at method level.
 
 ## Apply SQL annotations on test methods
 

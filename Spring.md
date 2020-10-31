@@ -40,9 +40,9 @@ To use it, following your Spring version, you have to add one of the dependencie
 </dependency>
 ```
 
-***With one of these dependencies, you have access to [core](https://github.com/quick-perf/doc/wiki/Core-annotations), [JVM](https://github.com/quick-perf/doc/wiki/JVM-annotations) and [SQL](https://github.com/quick-perf/doc/wiki/SQL-annotations) annotations.***
+***With one of these dependencies, you have access to [core](Core-annotations), [JVM](JVM-annotations) and [SQL](SQL-annotations) annotations.***
 
-_QuickPerf annotations are executed after the loading of the SpringContext._ So, for example, if you profile your JVM with [@ProfileJvm](https://github.com/quick-perf/doc/wiki/JVM-annotations#Profile-or-check-your-JVM), the profiling starts just after the loading of the Spring context.
+_QuickPerf annotations are executed after the loading of the SpringContext._ So, for example, if you profile your JVM with [@ProfileJvm](JVM-annotations#Profile-or-check-your-JVM), the profiling starts just after the loading of the Spring context.
 
 *Java code example with QuickPerfSpringRunner*
 ```java
@@ -57,7 +57,7 @@ _QuickPerf annotations are executed after the loading of the SpringContext._ So,
 
 ## Configuration for SQL annotations
 
-Before using [SQL annotations](https://github.com/quick-perf/doc/wiki/SQL-annotations), you have to add a *QuickPerfProxyBeanPostProcessor* bean.<br>
+Before using [SQL annotations](SQL-annotations), you have to add a *QuickPerfProxyBeanPostProcessor* bean.<br>
 To do this, you can look at the Java code examples below or [this Spring Boot project](https://github.com/quick-perf/quickperf-examples/tree/master/springboot-junit4).<br> 
 
 After that, you can evaluate the SQL properties of the database repositories, the Spring services or the Spring controller.
@@ -91,7 +91,7 @@ See the code of [this repository](https://github.com/quick-perf/quickperf-exampl
 
 ## Configure your project for QuickPerf JUnit 5
 
-Please follow the instructions described in [this page](https://github.com/quick-perf/doc/wiki/JUnit-5) to can use [JVM](https://github.com/quick-perf/doc/wiki/JVM-annotations) and [core](https://github.com/quick-perf/doc/wiki/Core-annotations) annotations.
+Please follow the instructions described in [this page](JUnit-5) to can use [JVM](JVM-annotations) and [core](Core-annotations) annotations.
 
 See the instructions described below to be able to use SQL annotations. 
 
@@ -107,7 +107,7 @@ You have to add the following dependency:
         </dependency>
 ```
 
-To can use [SQL annotations](https://github.com/quick-perf/doc/wiki/SQL-annotations), you have to add a *QuickPerfProxyBeanPostProcessor* bean.<br>
+To can use [SQL annotations](SQL-annotations), you have to add a *QuickPerfProxyBeanPostProcessor* bean.<br>
 To do this, you can look at the code examples below or [this Spring Boot project](https://github.com/quick-perf/quickperf-examples/tree/master/springboot-junit4).<br> 
 
 After that, you can evaluate the SQL properties of the database repositories, the Spring services or the Spring controller.

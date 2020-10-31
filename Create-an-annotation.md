@@ -113,10 +113,10 @@ loadRecorderExecutionOrdersAfterTestMethod() methods of [QuickPerfConfigLoader i
 5) Add an AnnotationConfig [here](https://github.com/quick-perf/quickperf/blob/master/sql/sql-annotations/src/main/java/org/quickperf/sql/config/library/SqlAnnotationsConfigs.java) (most of the time you are going to use the `PersistenceSqlRecorder.class` performance recorder class)
 6) Use the new AnnotationConfig in `loadAnnotationConfigs()` method of [SqlConfigLoader](https://github.com/quick-perf/quickperf/blob/master/sql/sql-annotations/src/main/java/org/quickperf/sql/config/library/SqlConfigLoader.java) 
 7) Complete the measure extractor and the performance issue verifier to make the test pass. Refactor to clean the code.
-8) In [SqlAnnotationBuilder](https://github.com/quick-perf/quickperf/blob/master/sql/sql-annotations/src/main/java/org/quickperf/sql/annotation/SqlAnnotationBuilder.java), add a method to can build the new annotation. This method could be used to define the annotation with [a global scope](https://github.com/quick-perf/doc/wiki/QuickPerf#annotation-scopes).
+8) In [SqlAnnotationBuilder](https://github.com/quick-perf/quickperf/blob/master/sql/sql-annotations/src/main/java/org/quickperf/sql/annotation/SqlAnnotationBuilder.java), add a method to can build the new annotation. This method could be used to define the annotation with [a global scope](QuickPerf#annotation-scopes).
 
 # Define custom annotations in a specific Maven module
-You can develop custom QuickPerf annotations and gather them in a Maven module. To develop the annotations, you can follow the [principles described above](#Principles-to-create-a-QuickPerf-annotation). To use them, you simply have to use the developed Maven dependency together with one QuickPerf dependency (see [here](https://github.com/quick-perf/doc/wiki/JUnit-4) for JUnit4 or [here](https://github.com/quick-perf/doc/wiki/Spring) for Spring). Don't hesitate to propose a [feature request](https://github.com/quick-perf/quickperf/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=) and a PR to integrate your annotations in the QuickPerf project!
+You can develop custom QuickPerf annotations and gather them in a Maven module. To develop the annotations, you can follow the [principles described above](#Principles-to-create-a-QuickPerf-annotation). To use them, you simply have to use the developed Maven dependency together with one QuickPerf dependency (see [here](JUnit-4) for JUnit4 or [here](Spring) for Spring). Don't hesitate to propose a [feature request](https://github.com/quick-perf/quickperf/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=) and a PR to integrate your annotations in the QuickPerf project!
 
 
 # Test your new annotation
@@ -130,4 +130,4 @@ You can develop custom QuickPerf annotations and gather them in a Maven module. 
  * [With TestNG](https://github.com/quick-perf/quickperf/tree/master/testng/testng-jvm-test/src/test/java/org/quickperf/testng/jvm)
 
 # Debug an annotation
-You can add [@DebugQuickPerf](https://github.com/quick-perf/doc/wiki/Core-annotations#DebugQuickPerf) on a test method to get debug data.
+You can add [@DebugQuickPerf](Core-annotations#DebugQuickPerf) on a test method to get debug data.
