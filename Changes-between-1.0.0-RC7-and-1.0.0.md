@@ -23,6 +23,7 @@
 * Add ExpectJdbcQueryExecution and ExpectMaxJdbcQueryExecution annotations
 * Add DisableStatements and EnableStatements annotations @jeanbisutti
 * Add suggestion to enable JDBC batching with Hibernate or Spring Boot @MrSnix & @jeanbisutti 
+* The error report now contains the database exception and the executed SQL if an improper SQL is executed. @jeanbisutti 
 * Add Javadoc to SQL annotations @FTarfasse
 * Add comment element to EnableQueriesWithoutBindParameters annotation @jeanbisutti
 * Provide Hibernate / Testcontainers / QuickPerf example @kanedafromparis [See example repository](https://github.com/quick-perf/quickperf-examples)
