@@ -32,6 +32,7 @@
 * Provide Spring boot / Testcontainers / QuickPerf example @kanedafromparis [See example repository](https://github.com/quick-perf/quickperf-examples)
 * Add non regression tests with PostgreSQL and MariaDB with the help of Testcontainers @jeanbisutti
 * Bump datasource-proxy dependency from 1.6 to 1.7 @jeanbisutti
+* Fix N+1 select issue typo @jeanbisutti
  
 ## JUnit 5
 * Add support for dynamic tests @loicmathieu 
