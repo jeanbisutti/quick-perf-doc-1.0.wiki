@@ -4,16 +4,19 @@
 # 🚀 New features and improvements
 
 ## Core
+* Add Javadoc to core annotations @FTarfasse
 * When an unexpected QuickPerf exception happens, display a link on the console to create a pre-filled Github issue @jeanbisutti
 
 
 ## JVM
+* Add Javadoc to JVM annotations @FTarfasse
 * Ability to enable JDK Flight Recording with OpenJDK JDK 8 @jeanbisutti
 * Display JVM info in the error report when QuickPerf can't enable JFR profiling @jeanbisutti
 * Fix wording: Java Mission Control replaced with JDK Mission Control @jeanbisutti
 * Bump JMC from 7.0.0 to 7.1.1 @jeanbisutti
 
 ## SQL
+* Add Javadoc to SQL annotations @FTarfasse
 
 ## JUnit 5
 
@@ -36,3 +39,4 @@
 @jeanbisutti <br>
 @hboutemy <br>
 @MohamedKaraga <br>
+@FTarfasse <br>
