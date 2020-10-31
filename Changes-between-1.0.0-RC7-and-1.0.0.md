@@ -3,6 +3,9 @@
 
 # 🚀 New features and improvements
 
+## General
+* Improve Readme @kanedafromparis
+
 ## Core
 * Add Javadoc to core annotations @FTarfasse
 * When an unexpected QuickPerf exception happens, display a link on the console to create a pre-filled Github issue @jeanbisutti
@@ -40,3 +43,4 @@
 @hboutemy <br>
 @MohamedKaraga <br>
 @FTarfasse <br>
+@kanedafromparis <br>
