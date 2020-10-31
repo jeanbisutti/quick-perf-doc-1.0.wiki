@@ -39,7 +39,7 @@
 * Add support for dynamic tests @loicmathieu 
 
 ## JUnit 5 & JVM
-* Execute only once @BeforeEach and @AfterEach code (from the JVM executing the test method)
+* Execute only once @BeforeEach and @AfterEach code (from the JVM executing the test method) @loicmathieu 
 
 ## Build
 * Add JDK 15 build @jeanbisutti
