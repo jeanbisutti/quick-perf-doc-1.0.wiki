@@ -11,6 +11,7 @@
 * Ability to enable JDK Flight Recording with OpenJDK JDK 8 @jeanbisutti
 * Display JVM info in the error report when QuickPerf can't enable JFR profiling @jeanbisutti
 * Fix wording: Java Mission Control replaced with JDK Mission Control @jeanbisutti
+* Bump JMC from 7.0.0 to 7.1.1 @jeanbisutti
 
 ## SQL
 
