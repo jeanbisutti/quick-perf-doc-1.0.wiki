@@ -50,6 +50,7 @@
 * Remove microSeconds and nanoSeconds elements from ExpectMaxExecutionTime annotation @loicmathieu & @jeanbisutti 
 
 ## SQL
+* Set default value from zero to one for ExpectSelect, ExpectInsert, ExpectUpdate, ExpectDelete, ExpectUpdatedColumn, and ExpectSelectedColumn annotations @jeanbisutti
 * Remove DisableCrossJoin and EnableCrossJoin annotations because modern databases replace the cross join @jeanbisutti
 
 ## JUnit 4
