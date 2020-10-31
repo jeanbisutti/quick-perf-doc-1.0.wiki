@@ -19,6 +19,7 @@
 * Add heap allocation test for JUnit 4.5 @jeanbisutti
 
 ## SQL
+* Add automatic configuration advices @jeanbisutti
 * Add Javadoc to SQL annotations @FTarfasse
 * Add comment element to EnableQueriesWithoutBindParameters annotation @jeanbisutti
  
