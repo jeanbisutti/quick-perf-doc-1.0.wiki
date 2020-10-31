@@ -50,6 +50,9 @@
 ## JUnit 4
 * JUnit 4 dependency has now to be provided @jeanbisutti 
 
+## JUnit 4
+* `junit-jupiter-engine` and `junit-platform-launcher` dependencies have now to be provided  @jeanbisutti & @loicmathieu
+
 # 👍 Contributors
 @jeanbisutti <br>
 @hboutemy <br>
