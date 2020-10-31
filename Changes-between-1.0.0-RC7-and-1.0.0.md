@@ -4,11 +4,11 @@
 # 🚀 New features and improvements
 
 ## General
+* When an unexpected QuickPerf exception happens, display a link on the console to create a pre-filled Github issue @jeanbisutti
 * Improve Readme @kanedafromparis
 
 ## Core
 * Add Javadoc to core annotations @FTarfasse
-* When an unexpected QuickPerf exception happens, display a link on the console to create a pre-filled Github issue @jeanbisutti
 
 ## JVM
 * Add Javadoc to JVM annotations @FTarfasse
@@ -19,7 +19,7 @@
 * Add heap allocation test for JUnit 4.5 @jeanbisutti
 
 ## SQL
-* Add automatic configuration advices @jeanbisutti
+* Add automatic configuration advice: when something is not well configured to have working SQL annotations, QuickPerf displays configuration advice on the console @jeanbisutti
 * Add Javadoc to SQL annotations @FTarfasse
 * Add comment element to EnableQueriesWithoutBindParameters annotation @jeanbisutti
  
