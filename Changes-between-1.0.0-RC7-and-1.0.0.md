@@ -45,7 +45,7 @@
 
 #  ⚠️ Breaking changes
 ## Core
-* Remove microSeconds and nanoSeconds elements from ExpectMaxExecutionTime annotation @jeanbisutti 
+* Remove microSeconds and nanoSeconds elements from ExpectMaxExecutionTime annotation @loicmathieu & @jeanbisutti 
 
 ## JUnit 4
 * JUnit 4 dependency has now to be provided @jeanbisutti 
