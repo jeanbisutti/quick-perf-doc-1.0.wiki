@@ -1,5 +1,3 @@
-# Changes between 1.0.0-RC7 and 1.0.0
-
 
 # 🚀 New features and improvements
 
