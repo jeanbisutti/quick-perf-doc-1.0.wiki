@@ -26,6 +26,7 @@
 * Add comment element to EnableQueriesWithoutBindParameters annotation @jeanbisutti
  
 ## JUnit 5
+* Add support for dynamic tests @loicmathieu 
 
 ## Build
 * Ability to deploy with a release profile without having to install with default profile previously @hboutemy
@@ -56,3 +57,4 @@
 @FTarfasse <br>
 @kanedafromparis <br>
 @MrSnix <br>
+@loicmathieu <br>
