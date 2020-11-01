@@ -30,6 +30,8 @@ Also, transform your tests in Spring QuickPerf tests:
 
 * **JUnit 5:** [Enable JUnit 5 automatic extension registration](JUnit-5#automatically-register-quickperf-extension) or add `@QuickPerfTest` on the test classes 
 
+If something is missing for some tests using SQL annotations, the console will display configurations to add.
+
 # Spring and JUnit 4
 ## QuickPerfSpringRunner
 **QuickPerfSpringRunner** adds QuickPerf features to *SpringRunner* (also called *SpringJUnit4ClassRunner*). <br>
