@@ -13,6 +13,7 @@ Check that the class implementing `SpecifiableGlobalAnnotations` uses the `org.q
 
 💡 [What is a global annotation?](QuickPerf#annotation-scopes)
 
+# JVM
 ## _org.openjdk.jmc:flightrecorder.rules.jdk:pom:7.0.0_ not found
 :point_right: <b>Maven</b>
 
@@ -43,7 +44,5 @@ repositories {
 	maven { url 'https://adoptopenjdk.jfrog.io/adoptopenjdk/jmc-libs' }
 } 
 ```
-
-# JVM
 
 # SQL
