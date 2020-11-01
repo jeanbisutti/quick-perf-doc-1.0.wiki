@@ -153,14 +153,16 @@ You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnn
 
 ## Other
 
-|Annotation                                                          |Short description                  |
-| -------------------------------------------------------------------|-----------------------------------|
-|[@ExpectJdbcBatching](./@ExpectJdbcBatching)                        | JDBC batching is enabled          |
-|[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)      | Max query execution time          |
-|[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)| Disables like with leading wildcard|
-|[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)  | Enables like with leading wildcard |
-|[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters)  | Disables queries without bind variables |
-|[@EnableQueriesWithoutBindParameters](./@EnableQueriesWithoutBindParameters)    | Enables queries without bind variables |
+|Annotation                                                                     |Short description                       |
+| ------------------------------------------------------------------------------|----------------------------------------|
+|[@ExpectJdbcQueryExecution](./@ExpectJdbcQueryExecution)                       | JDBC query execution number            |
+|[@ExpectMaxJdbcQueryExecution](./@ExpectMaxJdbcQueryExecution)                 | Max JDBC query execution number        |
+|[@ExpectJdbcBatching](./@ExpectJdbcBatching)                                   | JDBC batching is enabled               |
+|[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)                 | Max query execution time               |
+|[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)           | Disables like with leading wildcard    |
+|[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)             | Enables like with leading wildcard     |
+|[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters) | Disables queries without bind variables|
+|[@EnableQueriesWithoutBindParameters](./@EnableQueriesWithoutBindParameters)   | Enables queries without bind variables |
 
 # Guidelines to use the SQL annotations
 [Configure global annotations](#Configure-global-annotations)<br>
