@@ -54,6 +54,12 @@ You can use the [core](Core-annotations) and [JVM](JVM-annotations) annotations 
 Want to use [SQL annotations](SQL-annotations) with Spring5? Please read [this](Spring#spring-and-junit-5).
 
 ## Automatically register QuickPerf extension
+JUnit can automatically register QuickPerf extension. So, with this mechanism you don't have to add `QuickPerfTest` annotation on the test methods.
+
+To enable the automatic extension registering, add a `junit-platform.properties` file in `src/test/resources`. After that, add the following line to this file:
+```
+junit.jupiter.extensions.autodetection.enabled=true
+```
 
 ## Dynamic Tests
 With JUnit 5, you can create a test method that creates other tests, this special method is a test factory and it creates dynamic tests.
