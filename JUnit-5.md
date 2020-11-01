@@ -1,5 +1,5 @@
 # 🚩 Table of contents
-[Dependencies](#Dependencies)   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Annotations](#Annotations)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Dynamic Tests](#Dynamic-Tests) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Project examples](#Project-examples)
+[Dependencies](#Dependencies)   &nbsp;&nbsp;&nbsp;&nbsp; [Annotations](#Annotations)  &nbsp;&nbsp;&nbsp;&nbsp; [Dynamic Tests](#Dynamic-Tests) &nbsp;&nbsp;&nbsp;&nbsp; [Project examples](#Project-examples)
 
 ## Dependencies
 ⚠️ **_JUnit 5 >= 5.6.0 is required_**
