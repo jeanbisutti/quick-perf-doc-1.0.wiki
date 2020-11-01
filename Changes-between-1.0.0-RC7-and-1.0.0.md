@@ -20,7 +20,7 @@
 ## SQL
 * Add automatic configuration advice: when something is not well configured to have working SQL annotations, QuickPerf displays configuration advice on the console @jeanbisutti
 * Add Spring Boot 1 and Spring Boot 2 starters to ease configuration @jeanbisutti
-* Add ExpectJdbcQueryExecution and ExpectMaxJdbcQueryExecution annotations @jeanbisutti
+* Add [ExpectJdbcQueryExecution](./@ExpectJdbcQueryExecution) and [ExpectMaxJdbcQueryExecution](./@ExpectMaxJdbcQueryExecution)  annotations @jeanbisutti
 * Add DisableStatements and EnableStatements annotations @jeanbisutti
 * Add [ExpectMaxInsert](./@ExpectMaxInsert) annotation @MrSnix
 * Add [ExpectMaxDelete](./@ExpectMaxDelete) annotation @navkumar258
