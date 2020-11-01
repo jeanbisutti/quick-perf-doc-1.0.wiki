@@ -1,8 +1,10 @@
 # 🚩 Table of contents
-
+[Fast configuration with Spring Boot](#fast-configuration-with-spring-boot)<br><br>
 [Spring and JUnit 4](#Spring-and-JUnit-4)<br><br>
 [Spring and JUnit 5](#Spring-and-JUnit-5)<br><br>
 [Spring and TestNG](#Spring-and-TestNG)<br><br>
+
+# Fast configuration with Spring Boot
 
 # Spring and JUnit 4
 ## QuickPerfSpringRunner
