@@ -86,11 +86,15 @@ For example, QuickPerf displays the following message when an N+1 select is pres
        <tr>
             <td> <a href="./@ExpectJdbcBatching">@ExpectJdbcBatching</a> </td>
             <td> <a href="./@ExpectMaxQueryExecutionTime">@ExpectMaxQueryExecutionTime</a> </td>
-       </tr>      
-        <tr>
+       </tr>
+       <tr>
+            <td> <a href="./@DisableStatements">@DisableStatements</a> </td>
+            <td> <a href="./@EnableStatements">@EnableStatements</a> </td>
+       </tr>
+       <tr>
             <td> <a href="./@DisableExactlySameSelects">@DisableExactlySameSelects</a> </td>
             <td> <a href="./@EnableExactlySameSelects">@EnableExactlySameSelects</a> </td>
-       </tr>        
+       </tr>             
        <tr>
             <td> <a href="./@DisableSameSelectTypesWithDifferentParamValues">@DisableSameSelectTypesWithDifferentParamValues</a> </td>
             <td> <a href="./@EnableSameSelectTypesWithDifferentParamValues">@EnableSameSelectTypesWithDifferentParamValues</a> </td>
