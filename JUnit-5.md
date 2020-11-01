@@ -1,5 +1,5 @@
 # 🚩 Table of contents
-[Dependencies](#Dependencies)   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Annotations](#Annotations)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Dynamic Tests](#Dynamic-Tests) <br> 
+[Dependencies](#Dependencies)   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Annotations](#Annotations)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Dynamic Tests](#Dynamic-Tests) <br> 
 
 [Project examples](#Project-examples)
 
