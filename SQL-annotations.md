@@ -232,7 +232,7 @@ public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
 }
 ```
 
-⚠ *Reminder: The class implementing `SpecifiableGlobalAnnotations` has to be in org.quickperf package.*
+⚠ The class implementing `SpecifiableGlobalAnnotations` has to be in org.quickperf package.*
 
 
 ## Cancel the behavior of global annotations at method level
