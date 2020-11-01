@@ -37,8 +37,8 @@
 * Fix N+1 select issue typo @jeanbisutti
  
 ## JUnit 5
-*[QuickPerf extension can now be automatically registered](JUnit-5#automatically-register-quickperf-extension) @jeanbisutti
-* Add support for dynamic tests @loicmathieu 
+* [QuickPerf extension can now be automatically registered](JUnit-5#automatically-register-quickperf-extension) @jeanbisutti
+* [Add support for dynamic tests](JUnit-5#dynamic-tests) @loicmathieu 
 
 ## JUnit 5 & JVM
 * Execute only once @BeforeEach and @AfterEach code (from the JVM executing the test method) @loicmathieu 
