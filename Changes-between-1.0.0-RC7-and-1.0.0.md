@@ -68,6 +68,7 @@
    <groupId>org.quickperf</groupId>
    <artifactId>quick-perf-jfr-annotations</artifactId>
    <version>1.0.0</version>
+   <scope>test</scope>
 </dependency>
 ```
 
