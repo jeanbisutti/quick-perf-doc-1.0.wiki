@@ -265,7 +265,7 @@ Console:
 ```
 
 # Verifies resident set size (RSS)
-
+<
 ## @MeasureRSS
 
 You can measure the [Resident Set Size (RSS)](https://en.wikipedia.org/wiki/Resident_set_size) with this annotation. <br><br>
@@ -301,6 +301,7 @@ To be able to use the [ProfileJvm](#profilejvm) and [ExpectNoJvmIssue](#expectno
    <version>1.0.0</version>
 </dependency>
 ```
+If you get an org.openjdk.jmc:flightrecorder.rules.jdk:pom:7.0.0 not found issue, read [this](Frequently-Asked-Questions#orgopenjdkjmcflightrecorderrulesjdkpom700-not-found) to fix it.
 
 With these annotations, the JVM is profiled with the [JDK Flight Recorder](https://en.wikipedia.org/wiki/JDK_Flight_Recorder) (JFR), an event recorder built into the JVM.
 
