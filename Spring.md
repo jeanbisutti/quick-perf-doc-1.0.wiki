@@ -1,10 +1,34 @@
 # 🚩 Table of contents
-[Fast configuration with Spring Boot](#fast-configuration-with-spring-boot)<br><br>
+[Fast configuration with Spring Boot and JUnit 4/5](##fast-configuration-with-spring-boot-and-junit-45)<br><br>
 [Spring and JUnit 4](#Spring-and-JUnit-4)<br><br>
 [Spring and JUnit 5](#Spring-and-JUnit-5)<br><br>
 [Spring and TestNG](#Spring-and-TestNG)<br><br>
 
-# Fast configuration with Spring Boot
+# Fast configuration with Spring Boot and JUnit 4/5
+With Spring Boot 1, add the following dependency:
+```xml
+<dependency>
+  <groupId>org.quickperf</groupId>
+  <artifactId>quick-perf-springboot1-starter</artifactId>
+  <version>1.0.0</version>
+  <scope>test</scope>
+</dependency>
+```
+
+With Spring Boot 2, use this dependency
+```xml
+<dependency>
+  <groupId>org.quickperf</groupId>
+  <artifactId>quick-perf-springboot2-starter</artifactId>
+  <version>1.0.0</version>
+  <scope>test</scope>
+</dependency>
+```
+
+Also, transform your tests in Spring QuickPerf tests:
+* **JUnit 4:** Replace `@RunWith(SpringRunner.class)` by `@RunWith(QuickPerfSpringRunner.class)`
+
+* **JUnit 5:** [Enable JUnit 5 automatic extension registration](JUnit-5#automatically-register-quickperf-extension) or add `@QuickPerfTest` on the test classes 
 
 # Spring and JUnit 4
 ## QuickPerfSpringRunner
