@@ -20,7 +20,7 @@
     <img alt="@QuickPerf" src="https://img.shields.io/twitter/url?label=Twitter&style=social&url=https%3A%2F%2Ftwitter.com%2Fquickperf">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/quick-perf/doc/wiki/Frequently-Asked-Questions">
+  <a href="Frequently-Asked-Questions">
       :question:
   </a> 
   &nbsp;&nbsp;
