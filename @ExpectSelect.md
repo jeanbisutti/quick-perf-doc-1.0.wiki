@@ -3,7 +3,7 @@ Verifies the number of SELECT statements. <br>
 ### :wrench: Elements 
 |Name      |Type | Meaning                   | Default value  |
 | -------- |:---:|:-------------------------:|:--------------:|
-| value    | int |Number of select statements|        0       |
+| value    | int |Number of select statements|       1        |
 
 ### :mag_right: Example
 ```java
