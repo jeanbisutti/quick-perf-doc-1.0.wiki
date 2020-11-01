@@ -1,7 +1,10 @@
 # 🚩 Table of contents
 [Dependencies](#Dependencies)<br>
+
 [Annotations](#Annotations)<br>
+
 [Dynamic Tests](#Dynamic-Tests)<br>
+
 [Project examples](#Project-examples)
 
 ## Dependencies
