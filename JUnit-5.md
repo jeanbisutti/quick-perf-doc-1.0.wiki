@@ -1,7 +1,14 @@
 # 🚩 Table of contents
-[Dependencies](#Dependencies)   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Annotations](#Annotations)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Dynamic Tests](#Dynamic-Tests) <br> 
+[Dependencies](#Dependencies) <br> 
+
+[Annotations](#Annotations) <br> 
+
+[Automatically register QuickPerf extension](#Automatically-register-QuickPerf-extension) <br> 
+
+[Dynamic Tests](#Dynamic-Tests) <br> 
 
 [Project examples](#Project-examples)
+
 
 ## Dependencies
 ⚠️ **_JUnit 5 >= 5.6.0 is required_**
@@ -45,6 +52,8 @@ Then, add the following QuickPerf dependency in your POM file:
 You can use the [core](Core-annotations) and [JVM](JVM-annotations) annotations by adding `@QuickPerfTest` on the test class.
 
 Want to use [SQL annotations](SQL-annotations) with Spring5? Please read [this](Spring#spring-and-junit-5).
+
+## Automatically register QuickPerf extension
 
 ## Dynamic Tests
 With JUnit 5, you can create a test method that creates other tests, this special method is a test factory and it creates dynamic tests.
