@@ -77,7 +77,7 @@ For example, QuickPerf displays the following message when an N+1 select is pres
        </tr>   
        <tr>
            <td> <a href="./@ExpectDelete">@ExpectDelete</a> </td>
-           <td></td>
+           <td> <a href="./@ExpectMaxDelete">@ExpectMaxDelete</a> </td>
        </tr>   
        <tr>
             <td> <a href="./@DisplaySql">@DisplaySql</a> </td>
