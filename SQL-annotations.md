@@ -263,15 +263,16 @@ The annotations added on the test methods can help to document the code. For exa
 Among all the SQL annotations, we recommend using the following on test methods: 
 
 |Annotation                                             |Short description            |
-| ------------------------------------------------------|-----------------------------|
-|[@ExpectSelect](./@ExpectSelect)                       | SELECT number               |
-|[@ExpectMaxSelect](./@ExpectMaxSelect)                 | Max SELECT number           |
-|[@ExpectSelectedColumn](./@ExpectSelectedColumn)       | Selected columns number     |
-|[@ExpectMaxSelectedColumn](./@ExpectMaxSelectedColumn) | Max selected columns number |
-|[@ExpectInsert](./@ExpectInsert)                       | INSERT number               |
-|[@ExpectUpdate](./@ExpectUpdate)                       | UPDATE number               |
-|[@ExpectMaxUpdatedColumn](./@ExpectMaxUpdatedColumn)   | Max updated columns         |
-|[@ExpectDelete](./@ExpectDelete)                       | DELETE number               |
+| -------------------------------------------------------|-----------------------------|
+|[@ExpectJdbcQueryExecution](./@ExpectJdbcQueryExecution)| JDBC query execution number |
+|[@ExpectSelect](./@ExpectSelect)                        | SELECT number               |
+|[@ExpectMaxSelect](./@ExpectMaxSelect)                  | Max SELECT number           |
+|[@ExpectSelectedColumn](./@ExpectSelectedColumn)        | Selected columns number     |
+|[@ExpectMaxSelectedColumn](./@ExpectMaxSelectedColumn)  | Max selected columns number |
+|[@ExpectInsert](./@ExpectInsert)                        | INSERT number               |
+|[@ExpectUpdate](./@ExpectUpdate)                        | UPDATE number               |
+|[@ExpectMaxUpdatedColumn](./@ExpectMaxUpdatedColumn)    | Max updated columns         |
+|[@ExpectDelete](./@ExpectDelete)                        | DELETE number               |
 
 ## Test early, test often
 
