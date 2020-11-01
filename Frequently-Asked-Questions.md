@@ -14,6 +14,16 @@ Check that the class implementing `SpecifiableGlobalAnnotations` uses the `org.q
 💡 [What is a global annotation?](QuickPerf#annotation-scopes)
 
 # JVM
+
+## Is a long time spent doing GC?
+
+The fastest way to answer this question with QuickPerf is to use [ProfileJvm annotation](JVM-annotations#profilejvm).
+This annotation displays the GC time on the console: 
+```
+GARBAGE COLLECTION           
+Total pause     : 1,264 s   
+```
+
 ## _org.openjdk.jmc:flightrecorder.rules.jdk:pom:7.0.0_ not found
 :point_right: <b>Maven</b>
 
