@@ -46,3 +46,6 @@ repositories {
 ```
 
 # SQL
+
+## How to detect / fix N+1 selects
+Explanations [here](Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf)
