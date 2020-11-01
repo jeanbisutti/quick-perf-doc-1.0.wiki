@@ -1,8 +1,8 @@
-**What is a QuickPerf test?**
+## What is a QuickPerf test?
 
 A _QuickPerf test_ executes QuickPerf annotations.
 
-**How to create a QuickPerf test?**
+## How to create a QuickPerf test?
 
 * **JUnit 4:** Add `@RunWith(QuickPerfJUnitRunner.class)` on the test class
 
