@@ -1,5 +1,3 @@
-***Preview feature*** *(feedbacks welcome)*
-
 The test will fail if a query without bind parameters is found.<br>
 
 Keep in mind that bind parameters is an essential feature to prevent SQL injections and can help improve performance: <br>
