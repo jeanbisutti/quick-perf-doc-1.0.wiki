@@ -121,16 +121,17 @@ For example, QuickPerf displays the following message when an N+1 select is pres
 
 ## INSERT statements
 
-|Annotation                      |Short description       |
-| -------------------------------|------------------------|
-|[@ExpectInsert](./@ExpectInsert)| INSERT number          |
-|[@ExpectMaxInsert](./@ExpectMaxInsert)| Max INSERT number|
+|Annotation                            |Short description       |
+| -------------------------------------|------------------------|
+|[@ExpectInsert](./@ExpectInsert)      | INSERT number          |
+|[@ExpectMaxInsert](./@ExpectMaxInsert)| Max INSERT number      |
 
 ## DELETE statements
 
-|Annotation                      |Short description|
-| -------------------------------|-----------------|
-|[@ExpectDelete](./@ExpectDelete)| DELETE number   |
+|Annotation                            |Short description |
+| -------------------------------------|------------------|
+|[@ExpectDelete](./@ExpectDelete)      | DELETE number    |
+|[@ExpectMaxDelete](./@ExpectMaxDelete)| Max DELETE number|
 
 ## UPDATE statements
 
