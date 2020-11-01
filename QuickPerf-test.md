@@ -8,6 +8,6 @@ A _QuickPerf test_ executes QuickPerf annotations.
 
 * **JUnit 4 + Spring:** Replace `@RunWith(SpringRunner.class)` by `@RunWith(QuickPerfSpringRunner.class)`
 
-* **JUnit 5:** Add `@QuickPerfTest` on the test class or [enable automatic extension registration](JUnit-5#automatically-register-quickperf-extension)
+* **JUnit 5:** [Enable JUnit 5 automatic extension registration](JUnit-5#automatically-register-quickperf-extension) or add `@QuickPerfTest` on the test classes 
 
 * **TestNG:** No annotation to add
