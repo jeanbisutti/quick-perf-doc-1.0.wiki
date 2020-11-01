@@ -299,6 +299,7 @@ To be able to use the [ProfileJvm](#profilejvm) and [ExpectNoJvmIssue](#expectno
    <groupId>org.quickperf</groupId>
    <artifactId>quick-perf-jfr-annotations</artifactId>
    <version>1.0.0</version>
+   <scope>test</scope>
 </dependency>
 ```
 If you get an org.openjdk.jmc:flightrecorder.rules.jdk:pom:7.0.0 not found issue, read [this](Frequently-Asked-Questions#orgopenjdkjmcflightrecorderrulesjdkpom700-not-found) to fix it.
