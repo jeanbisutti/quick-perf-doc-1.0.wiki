@@ -292,7 +292,17 @@ With this annotation, the test will fail if the [Resident Set Size (RSS)](https:
 | unit     | AllocationUnit |RAM unit   |
 
 # Profile or check your JVM
-With the following annotations, the JVM is profiled with the [JDK Flight Recorder](https://en.wikipedia.org/wiki/JDK_Flight_Recorder) (JFR), an event recorder built into the JVM.
+
+To be able to use the ProfileJvm and ExpectNoJvmIssue annotations, you must add the following dependency:
+```xml
+<dependency>
+   <groupId>org.quickperf</groupId>
+   <artifactId>quick-perf-jfr-annotations</artifactId>
+   <version>1.0.0</version>
+</dependency>
+```
+
+With these annotations, the JVM is profiled with the [JDK Flight Recorder](https://en.wikipedia.org/wiki/JDK_Flight_Recorder) (JFR), an event recorder built into the JVM.
 
 The profiling content is saved in a _.jfr_ file.
 
