@@ -164,7 +164,7 @@ You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnn
 |[@ExpectJdbcBatching](./@ExpectJdbcBatching)                                   | JDBC batching is enabled               |
 |[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)                 | Max query execution time               |
 |[@DisableStatements](./@DisableStatements)                                     | Disables java.sql.Statement            |
-|[@EnableStatements](./@EnableStatements)                                     | Enablesjava.sql.Statement            |
+|[@EnableStatements](./@EnableStatements)                                       | Enablesjava.sql.Statement              |
 |[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)           | Disables like with leading wildcard    |
 |[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)             | Enables like with leading wildcard     |
 |[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters) | Disables queries without bind variables|
