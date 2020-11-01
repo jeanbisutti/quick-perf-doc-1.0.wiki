@@ -5,7 +5,7 @@
 [Spring and TestNG](#Spring-and-TestNG)<br><br>
 
 # Fast configuration with Spring Boot and JUnit 4/5
-With Spring Boot 1, add the following dependency:
+With Spring Boot 1, add the following dependency
 ```xml
 <dependency>
   <groupId>org.quickperf</groupId>
