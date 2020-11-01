@@ -293,7 +293,7 @@ With this annotation, the test will fail if the [Resident Set Size (RSS)](https:
 
 # Profile or check your JVM
 
-To be able to use the ProfileJvm and ExpectNoJvmIssue annotations, you must add the following dependency:
+To be able to use the [ProfileJvm](#profilejvm) and [ExpectNoJvmIssue](#expectnojvmissue) annotations, you must add the following dependency:
 ```xml
 <dependency>
    <groupId>org.quickperf</groupId>
