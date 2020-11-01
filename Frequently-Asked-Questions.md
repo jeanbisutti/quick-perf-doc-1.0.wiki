@@ -23,6 +23,7 @@ This annotation displays the GC time on the console:
 GARBAGE COLLECTION           
 Total pause     : 1,264 s   
 ```
+This information can help choose a heap size, for example, with [HeapSize annotation](JVM-annotations#heapsize), to limit GC duration and test length.
 
 ## _org.openjdk.jmc:flightrecorder.rules.jdk:pom:7.0.0_ not found
 :point_right: <b>Maven</b>
