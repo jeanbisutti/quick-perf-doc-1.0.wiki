@@ -32,7 +32,7 @@
 * Add comment element to EnableQueriesWithoutBindParameters annotation [*@jeanbisutti*](https://github.com/jeanbisutti)
 * Provide Hibernate / Testcontainers / QuickPerf example [*@kanedafromparis*](https://github.com/kanedafromparis) [See example repository](https://github.com/quick-perf/quickperf-examples)
 * Provide Spring boot / Testcontainers / QuickPerf example [*@kanedafromparis*](https://github.com/kanedafromparis) [See example repository](https://github.com/quick-perf/quickperf-examples)
-* Add non regression tests with PostgreSQL and MariaDB with the help of Testcontainers [*@jeanbisutti*](https://github.com/jeanbisutti)
+* Add non-regression tests with PostgreSQL and MariaDB with the help of Testcontainers [*@jeanbisutti*](https://github.com/jeanbisutti)
 * Bump datasource-proxy dependency from 1.6 to 1.7 [*@jeanbisutti*](https://github.com/jeanbisutti)
 * Fix N+1 select issue typo [*@jeanbisutti*](https://github.com/jeanbisutti)
  
