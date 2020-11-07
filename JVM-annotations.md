@@ -20,6 +20,7 @@
 [Profile or check your JVM](#Profile-or-check-your-JVM) <br>
 &nbsp;  &nbsp; [@ProfileJvm](#profilejvm) &nbsp;|&nbsp; [@ExpectNoJvmIssue](#expectnojvmissue)
 
+[Global JVM annotations](#Global-JVM-annotations) <br>
 
 [Test examples](#Test-examples)
 
@@ -416,6 +417,8 @@ then you can increase the stack depth value in this way:
 |Name      |Type           | Meaning           | Default value |
 | -------- |:--------------:|:-----------------:|:-------------:|
 | score    | int            |Rule score (<=100) |      60       |
+
+# Global JVM annotations
 
 # Test examples
 [With JUnit 4](https://github.com/quick-perf/quickperf-examples/tree/master/jvm-junit4)<br><br>
