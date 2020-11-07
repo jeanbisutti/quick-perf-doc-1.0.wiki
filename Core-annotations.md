@@ -79,7 +79,7 @@ Disables QuickPerf features.
 QuickPerf developers can use _@DebugQuickPerf_ to display debugging information on the console.
 
 ## Configure core annotations with a global scope
-Annotations having a [global scope](QuickPerf#annotation-scopes) apply on each test.
+Annotations with a [global scope](QuickPerf#annotation-scopes) apply on each test.
 
 `org.quickperf.annotation.CoreAnnotationBuilder` helps to configure core annotations with a global scope.
 
