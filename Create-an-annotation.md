@@ -122,7 +122,9 @@ You can develop custom QuickPerf annotations and gather them in a Maven module. 
 # Test your new annotation
 
 ## Test your SQL annotation
-  See [SQL integration tests](https://github.com/quick-perf/quickperf/tree/master/sql/sql-integration-test/src/test/java).
+ * [With a memory database](https://github.com/quick-perf/quickperf/tree/master/sql/sql-memory-test/src/test/java)
+ * [With PostgreSQL](https://github.com/quick-perf/quickperf/tree/master/sql/sql-testcontainers-test/postgresql-test/src/test/java/org/quickperf/sql)
+ * [With MariaDB](https://github.com/quick-perf/quickperf/tree/master/sql/sql-testcontainers-test/mariadb-test/src/test/java/org/quickperf/sql)
 
 ## Test your JVM annotation
  * [With JUnit 4](https://github.com/quick-perf/quickperf/tree/master/junit4/junit4-12-jvm-test/src/test/java/org/quickperf/jvm)
