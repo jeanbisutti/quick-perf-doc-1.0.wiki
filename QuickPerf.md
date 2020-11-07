@@ -67,7 +67,7 @@ An annotation can have three scopes: **global**, **class**, **method**
 <summary>Scope definitions</summary>
 
 * **Global scope** <br>
-The annotation applies on each [QuickPerf test](QuickPerf-test).<br>
+The annotation applies to each [QuickPerf test](QuickPerf-test).<br>
 To configure global scope annotations, create a class implementing `SpecifiableGlobalAnnotations` interface in an `org.quickperf` package.  <br>
 `CoreAnnotationBuilder`, `SqlAnnotationBuilder`, and `JvmAnnotationBuilder`are available to help to build global scope annotations.
 * **Class scope** <br>

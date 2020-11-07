@@ -420,7 +420,7 @@ then you can increase the stack depth value in this way:
 
 # Global JVM annotations
 
-Annotations with a [global scope](QuickPerf#annotation-scopes) apply on each test.
+Annotations with a [global scope](QuickPerf#annotation-scopes) apply to each test.
 
 `org.quickperf.jvm.annotation.JvmAnnotationBuilder` and `org.quickperf.jvm.jfr.annotation.JfrAnnotationBuilder` help to configure JVM annotations with a global scope.
 

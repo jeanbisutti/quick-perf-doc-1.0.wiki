@@ -182,7 +182,7 @@ You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnn
 
 ## Configure global annotations
 
-Annotations with a [*global scope*](QuickPerf#annotation-scopes), also called *global annotations*, apply on each test.
+Annotations with a [*global scope*](QuickPerf#annotation-scopes), also called *global annotations*, apply to each test.
 
 Let's suppose that we add QuickPerf to an application having automatic tests. Configuring global annotations can allow us to detect some performance bottlenecks rapidly. 
 
