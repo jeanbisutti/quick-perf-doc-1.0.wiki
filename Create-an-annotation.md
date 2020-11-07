@@ -2,7 +2,7 @@ On this page, you will learn the principles to create a QuickPerf annotation. Af
 
 # 🚩 Table of contents
 [Principles to create a QuickPerf annotation](#Principles-to-create-a-QuickPerf-annotation)
-* [Declare a SPI implementation](#Declare-a-SPI-implementation)
+* [Declare an SPI implementation](#Declare-an-SPI-implementation)
 * [Implement QuickPerfConfigLoader](#Implement-QuickPerfConfigLoader)
 * [Define the configuration of an annotation](#Define-the-configuration-of-a-given-annotation)
 
@@ -22,7 +22,7 @@ On this page, you will learn the principles to create a QuickPerf annotation. Af
 
 *The code examples below come from [sql-annotations Maven module](https://github.com/quick-perf/quickperf/tree/master/sql-annotations).*
 
-## Declare a SPI implementation
+## Declare an SPI implementation
 QuickPerf uses the Service Provider Interface ([SPI](https://docs.oracle.com/javase/tutorial/sound/SPI-intro.html)) to dynamically load the configurations of annotations.
 
 A file named *org.quickperf.config.library.QuickPerfConfigLoader* has to be in src/main/resources/META-INF/services:
