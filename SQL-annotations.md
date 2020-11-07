@@ -35,7 +35,7 @@ To promote performance at the beginning of application development, we can
 ### [Configuration for JUnit 4](JUnit-4)
 
 ## Check the configuration
-To check that the configuration is properly done, you can try to add an annotation on a test method in order to make it fail. For example, add @ExpectSelect(0) on a test method that is supposed to send one or several selects to the databa
+To check that the configuration is properly done, you can try to add an annotation on a test method in order to make it fail. For example, add @ExpectSelect(0) on a test method that is supposed to send one or several selects to the database.
 ## Use SQL annotationsYou can use SQL annotations with a [global scope](#configure-global-annotations), a class scope or a [method scope](#apply-sql-annotations-on-test-methods).
 
 ## Automatic framework detection
