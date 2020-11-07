@@ -1,6 +1,6 @@
 Sometimes, QuickPerf can display a web URL in the console. It is useful to have a clickable web URL in your IDE to open it with a simple click.
 
-_Example of clickable web url_
+_Example of clickable web URL_
 <p align="center"><img src="https://github.com/quick-perf/doc/blob/master/doc/images/Web_ressource.PNG"></p>
 
 ### IntelliJ
