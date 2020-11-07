@@ -86,7 +86,7 @@ public List<DynamicTest> execute_two_select_but_five_select_expected() {
 }
 ```
 
-The `@ExpectSelect(2)` annotation will apply to both dynamic tests, as each generates only one query you will have two failures (one for each test).
+The `@ExpectSelect(2)` annotation will apply to both dynamic tests; as each generates only one query, you will have two failures (one for each test).
 The correct usage would have been `@ExpectSelect(1)`.
 
 
