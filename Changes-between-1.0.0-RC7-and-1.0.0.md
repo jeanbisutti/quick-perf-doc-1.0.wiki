@@ -98,4 +98,4 @@
 
 [@MrSnix](https://github.com/MrSnix) <br>
 
-[@navkumar258*(https://github.com/navkumar258)
+[@navkumar258](https://github.com/navkumar258)
