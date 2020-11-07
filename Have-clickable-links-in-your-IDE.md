@@ -6,6 +6,6 @@ _Example of clickable web URL_
 ### IntelliJ
 Web URL is clickable since IntelliJ 2019.
 
-For the oldest versions, you can use [Awesome console](https://plugins.jetbrains.com/plugin/7677-awesome-console) plugin.
+For the oldest versions, you can use THE [Awesome console](https://plugins.jetbrains.com/plugin/7677-awesome-console) plugin.
 
-💡 If links are displayed on more one line, uncheck _Use soft wraps in console_ (Editor -> General -> Console).
+💡 If links are displayed on more than one line, uncheck _Use soft wraps in console_ (Editor -> General -> Console).
