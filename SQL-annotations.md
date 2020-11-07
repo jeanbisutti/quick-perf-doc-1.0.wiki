@@ -172,7 +172,7 @@ You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnn
 # Guidelines to use the SQL annotations
 [Configure global annotations](#Configure-global-annotations)<br>
 
-[Cancel the behavior of global annotations at method level](#Cancel-the-behavior-of-global-annotations-at-method-level)<br>
+[Cancel the behavior of global annotations at the method level](#Cancel-the-behavior-of-global-annotations-at-the-method-level)<br>
 
 [Apply SQL annotations on methods](#apply-sql-annotations-on-test-methods)<br>
 
@@ -240,7 +240,7 @@ public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
 ⚠ The class implementing `SpecifiableGlobalAnnotations` has to be in org.quickperf package.*
 
 
-## Cancel the behavior of global annotations at method level
+## Cancel the behavior of global annotations at the method level
 
 In some specific cases, you may want to disable dôme global annotations.
 
