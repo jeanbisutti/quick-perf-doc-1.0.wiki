@@ -1,4 +1,4 @@
-Sometimes, QuickPerf can display a web url in the console. It is useful to have a clickable web url in your IDE, to be able to open it by a simple click.
+Sometimes, QuickPerf can display a web URL in the console. It is useful to have a clickable web URL in your IDE to open it with a simple click.
 
 _Example of clickable web url_
 <p align="center"><img src="https://github.com/quick-perf/doc/blob/master/doc/images/Web_ressource.PNG"></p>
