@@ -107,7 +107,7 @@ loadRecorderExecutionOrdersAfterTestMethod() methods of [QuickPerfConfigLoader i
 
 ## Steps to follow to add a SQL annotation to QuickPerf
 1) Add the SQL annotation [here](https://github.com/quick-perf/quickperf/tree/master/sql/sql-annotations/src/main/java/org/quickperf/sql/annotation)
-2) Add a test [here](https://github.com/quick-perf/quickperf/tree/master/sql/sql-integration-test/src/test/java)
+2) Add a test [here](https://github.com/quick-perf/quickperf/tree/master/sql/sql-memory-test/src/test/java)
 3) Add a new package in [sql-annotations Maven module](https://github.com/quick-perf/quickperf/tree/master/sql/sql-annotations/src/main/java/org/quickperf/sql)
 4) In this new package add a performance measure extractor and a performance issue verifier. You can look at [these examples](https://github.com/quick-perf/quickperf/tree/master/sql/sql-annotations/src/main/java/org/quickperf/sql/insert).
 5) Add an AnnotationConfig [here](https://github.com/quick-perf/quickperf/blob/master/sql/sql-annotations/src/main/java/org/quickperf/sql/config/library/SqlAnnotationsConfigs.java) (most of the time you are going to use the `PersistenceSqlRecorder.class` performance recorder class)
