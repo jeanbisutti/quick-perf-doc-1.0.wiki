@@ -31,7 +31,7 @@ To promote performance at the beginning of application development, we can
 
 # Quickstart
 ## Add configuration 
-### [Configuration for Spring (JUnit 4, JUnit 5, TestNG)](Spring)
+### [Configuration for Spring (JUnit 4, JUnit 5)](Spring)
 ### [Configuration for JUnit 4](JUnit-4)
 
 ## Check the configuration
