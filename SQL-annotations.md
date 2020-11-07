@@ -22,8 +22,8 @@ To promote performance at the beginning of application development, we can
 ***[Why limit the number of selected columns?](Why-limit-the-number-of-selected-columns)***
 * **Reduce SQL queries execution time**
   * **Spot long queries** with [@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)
-  * **Avoid SQL statements without bind parameters**, detect them by using [@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters)
-  * **Avoid SQL statements having a LIKE pattern starting with a wildcard**, identify them by using [@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)
+  * **Avoid SQL statements without bind parameters**. Detect them by using [@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters)
+  * **Avoid SQL statements having a LIKE pattern starting with a wildcard**. Identify them by using [@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)
 
 * ...
 
