@@ -257,7 +257,7 @@ Suppose you are developing a new feature, perhaps with the help of *Test-Driven 
 
 ## Apply SQL annotations on test methods
 
-In addition to the performance properties verified by the global annotations, others can be checked for some test methods.
+In addition to the performance properties verified by the global annotations, you can check others for some test methods..
 
 The annotations added on the test methods can help to document the code. For example, by reading ```@ExpectSelect(1)``` annotation applied on a test method, we know that we expect exactly one select sent to the database.
 
