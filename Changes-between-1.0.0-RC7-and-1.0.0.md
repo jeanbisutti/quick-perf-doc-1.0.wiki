@@ -2,7 +2,7 @@
 # 🚀 New features and improvements
 
 ## General
-* Add configurable verbosity of annotation display @kanedafromparis (idea) & @FTarfasse (implementation)
+* [Add configurable verbosity of the annotation display](./Limit-console-verbosity) @kanedafromparis (idea) & @FTarfasse (implementation)
 * When an unexpected QuickPerf exception happens, display a link on the console to create a pre-filled Github issue @jeanbisutti
 * Improve Readme @kanedafromparis
 
