@@ -84,11 +84,18 @@
 * `junit-jupiter-engine` and `junit-platform-launcher` dependencies have now to be provided  [*@jeanbisutti*](https://github.com/jeanbisutti) & [*@loicmathieu*](https://github.com/loicmathieu)
 
 # 👍 Contributors
-[*@jeanbisutti*](https://github.com/jeanbisutti) <br>
-[*@hboutemy*](https://github.com/hboutemy) <br>
-[*@MohamedKaraga*](https://github.com/MohamedKaraga) <br>
-[*@FTarfasse*](https://github.com/FTarfasse) <br>
-[*@kanedafromparis*](https://github.com/kanedafromparis) <br>
-[*@MrSnix*](https://github.com/MrSnix) <br>
-[*@loicmathieu*](https://github.com/loicmathieu) <br>
-[*@navkumar258*](https://github.com/navkumar258)
+[@jeanbisutti](https://github.com/jeanbisutti) <br>
+
+[@FTarfasse](https://github.com/FTarfasse) <br>
+
+[@hboutemy](https://github.com/hboutemy) <br>
+
+[@kanedafromparis](https://github.com/kanedafromparis) <br>
+
+[@loicmathieu](https://github.com/loicmathieu) <br>
+
+[@MohamedKaraga](https://github.com/MohamedKaraga) <br>
+
+[@MrSnix](https://github.com/MrSnix) <br>
+
+[@navkumar258*(https://github.com/navkumar258)
