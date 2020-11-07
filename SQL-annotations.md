@@ -194,7 +194,7 @@ We recommend to configure the following SQL global annotations:
 |[@ExpectJdbcBatching](./@ExpectJdbcBatching)                                              | JDBC batching is enabled                                      |
 |[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)                            | Max query execution time                                      |
 |[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                      | Disable like with leading wildcard                            |
-|[@DisableExactlySameSelects](./@DisableExactlySameSelects)                                  | Disable exactly same SELECT statements                    |
+|[@DisableExactlySameSelects](./@DisableExactlySameSelects)                                  | Disable the same SELECT statements                    |
 
 A _SqlAnnotationBuilder_ class is available to configure SQL global annotations easily.
 
