@@ -150,7 +150,7 @@ For example, QuickPerf displays the following message when an N+1 select is pres
 |Annotation                                                  |Short description                        |
 | -----------------------------------------------------------|-----------------------------------------|
 |[@DisplaySql](./@DisplaySql)                                | Displays SQL                             |
-|[@DisplaySqlOfTestMethodBody](./@DisplaySqlOfTestMethodBody)| Displays SQL executed in test method body|
+|[@DisplaySqlOfTestMethodBody](./@DisplaySqlOfTestMethodBody)| Displays SQL executed in the test method body|
 
 You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnnotations) in debug activity.
 
