@@ -253,7 +253,7 @@ You can use the following annotations to disable the [recommended global annotat
 |[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)                      |Cancels behavior of [@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                      |
 |[@ExpectJdbcBatching(batchSize=0)](./@ExpectJdbcBatching)                               |Cancels behavior of [@ExpectJdbcBatching](./@ExpectJdbcBatching)                                              |
 
-Suppose you are developing a new feature, perhaps with the help of *Test-Driven Development (TDD)*. The test may fail because the business property does not work. The test may also fail because of performance-related properties. To do one step at a time, you can _temporarily_ disable global annotations by applying [@FunctionalIteration](core-annotations#disablequickperf), or [@DisableQuickPerf](core-annotations#disablequickperf) or [@DisableGlobalAnnotations](core-annotations#disableglobalannotations) at the method level.
+Suppose you are developing a new feature, perhaps with the help of *Test-Driven Development (TDD)*. The test may fail because the business property does not work. The test may also fail because of performance-related properties. To do one step at a time, you can _temporarily_ disable global annotations by applying [@FunctionalIteration](core-annotations#disablequickperf), or [@DisableQuickPerf](core-annotations#disablequickperf), or [@DisableGlobalAnnotations](core-annotations#disableglobalannotations) at the method level.
 
 ## Apply SQL annotations on test methods
 
