@@ -95,6 +95,7 @@ The annotation is on the test method. It overrides the configuration of the same
 <table>
  <tr>
     <td align="center"><h3><a href="./Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf">Detect and fix N+1 select</a></h3></td>
+    <td align="center"><h3><a href="./Limit-console-verbosity">Limit console verbosity</a></h3></td>
     <td align="center"><h3><a href="./Disable-QuickPerf">Disable QuickPerf</a></h3></td>
     <td align="center"><h3><a href="./Create-an-annotation">Create an annotation</a></h3></td>
  </tr>
