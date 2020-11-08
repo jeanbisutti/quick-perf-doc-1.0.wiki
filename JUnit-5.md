@@ -47,7 +47,7 @@ Then, add the following QuickPerf dependency in your POM file:
 
 You can use the [core](Core-annotations) and [JVM](JVM-annotations) annotations (except the profiling annotations by adding `@QuickPerfTest` on the test class.
 
-💡 Want to use [SQL annotations](SQL-annotations) with **Spring**? Please read [this](Spring#spring-and-junit-5).
+💡 Want to use [**SQL annotations**](SQL-annotations) with **Spring**? Please read [this](Spring#spring-and-junit-5).
 
 ## QuickPerf test
 
