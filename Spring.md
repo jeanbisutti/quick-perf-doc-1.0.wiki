@@ -139,7 +139,7 @@ public class PlayerRepositoryTest {
 
 ## REST controller without MockMvc
 
-You have to execute the test in a dedicated JVM, for example using `HeapSize` annotation.
+You have to execute the test in a dedicated JVM, for example, using `HeapSize` annotation.
 
 If you don't do this, QuickPerf will display the following message on the console to help you in the configuration:
 
