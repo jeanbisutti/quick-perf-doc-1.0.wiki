@@ -195,7 +195,7 @@ The use of QuickPerf to detect N+1 selects in a Spring Boot, a Quarkus or a Micr
 QuickPerf automatically detects that the tested code uses _Hibernate_ or _Spring Data JPA_. When a test is failing possibly due to an N+1 select, QuickPerf proposes ways to fix an N+1 select with _Hibernate_ or _Spring Data JPA_:
 
 ```
-Perhaps you are facing a N+1 select issue
+Perhaps you are facing an N+1 select issue
 	* With Hibernate, you may fix it by using JOIN FETCH
 	                                       or LEFT JOIN FETCH
 	                                       or FetchType.LAZY
