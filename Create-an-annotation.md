@@ -18,7 +18,7 @@ On this page, you will learn the principles to create a QuickPerf annotation. Af
 
 # Principles to create a QuickPerf annotation
 
-⚠️ *You can follow all the instructions below if you create a new annotation type (that is to say not a core, a JVM or a SQL annotation) or if [you define annotations in a specific Maven module](#Define-custom-annotations-in-a-specific-Maven-module). Otherwise, you can read this part and follow the instructions given [here](#Create-a-core-a-JVM-or-a-SQL-annotation).*
+⚠️ *You can follow all the instructions hereafter  if you create a new annotation type (that is to say not a core, a JVM or a SQL annotation) or if [you define annotations in a specific Maven module](#Define-custom-annotations-in-a-specific-Maven-module). Otherwise, you can read this part and follow the instructions given [here](#Create-a-core-a-JVM-or-a-SQL-annotation).*
 
 *The code examples below come from [sql-annotations Maven module](https://github.com/quick-perf/quickperf/tree/master/sql-annotations).*
 
