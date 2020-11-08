@@ -95,16 +95,16 @@ The correct usage would have been `@ExpectSelect(1)`.
 
 ## Project examples
 
-[jvm-junit5](https://github.com/quick-perf/quickperf-examples/tree/master/jvm-junit5)
+[JVM & JUnit 5](https://github.com/quick-perf/quickperf-examples/tree/master/jvm-junit5)
 
-[hibernate-junit5](https://github.com/quick-perf/quickperf-examples/tree/master/hibernate-junit5)
+[Hibernate & JUnit 5](https://github.com/quick-perf/quickperf-examples/tree/master/hibernate-junit5)
 
-[springboot-junit5](https://github.com/quick-perf/quickperf-examples/tree/master/springboot-junit5)
+[Spring Boot & JUnit 5](https://github.com/quick-perf/quickperf-examples/tree/master/springboot-junit5)
 
-[testcontainers-springboot-junit5](https://github.com/quick-perf/quickperf-examples/tree/master/tc-springboot-junit5)
+[Spring Boot & JUnit 5 & Testcontainers](https://github.com/quick-perf/quickperf-examples/tree/master/tc-springboot-junit5)
 
-[micronaut-hibernate-jpa](https://github.com/quick-perf/quickperf-examples/tree/master/micronaut-hibernate-jpa)
+[Micronaut & Hibernate](https://github.com/quick-perf/quickperf-examples/tree/master/micronaut-hibernate-jpa)
 
-[micronaut-data-jdbc](https://github.com/quick-perf/quickperf-examples/tree/master/micronaut-data-jdbc)
+[Micronaut Data](https://github.com/quick-perf/quickperf-examples/tree/master/micronaut-data-jdbc)
 
-[quarkus](https://github.com/quick-perf/quickperf-examples/tree/master/quarkus)
+[Quarkus](https://github.com/quick-perf/quickperf-examples/tree/master/quarkus)
