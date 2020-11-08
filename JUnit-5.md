@@ -1,9 +1,7 @@
 # 🚩 Table of contents
 [Dependencies](#Dependencies) <br> 
 
-[Annotations](#Annotations) <br> 
-
-[Automatically register QuickPerf extension](#Automatically-register-QuickPerf-extension) <br> 
+[QuickPerf test](#QuickPerf-test)
 
 [Dynamic Tests](#Dynamic-Tests) <br> 
 
@@ -47,8 +45,6 @@ Then, add the following QuickPerf dependency in your POM file:
  </dependency>
 ```
 
-## Annotations
-
 You can use the [core](Core-annotations) and [JVM](JVM-annotations) annotations (except the profiling annotations by adding `@QuickPerfTest` on the test class.
 
 Want to use [SQL annotations](SQL-annotations) with Spring5? Please read [this](Spring#spring-and-junit-5).
@@ -57,9 +53,8 @@ Want to use [SQL annotations](SQL-annotations) with Spring5? Please read [this](
 
 A QuickPerf test executes QuickPerf annotations. With JUnit 5, you can transform your tests into QuickPerf tests in two ways.
 
-## @QuickPerfTest
-Add `QuickPerfTest` annotation the test classes.
-
+## QuickPerfTest annotation
+Add `@QuickPerfTest` on the test classes.
 
 ## Automatically register QuickPerf extension
 JUnit 5 can automatically register QuickPerf extension. So, with this mechanism, you don't have to add `QuickPerfTest` annotation on the test methods.
