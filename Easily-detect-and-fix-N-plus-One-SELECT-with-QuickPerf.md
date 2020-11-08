@@ -10,7 +10,7 @@
 
 # What is an N+1 select?
 
-For the following examples, this SQL script was previously executed: 
+For the following examples, the test  executes the following script before the execution of the test method body:
 ```sql
     INSERT INTO TEAM VALUES (1, 'Manchester United');
     INSERT INTO TEAM VALUES (2, 'Atlético de Madrid');
