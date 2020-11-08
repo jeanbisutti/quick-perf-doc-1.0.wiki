@@ -1,8 +1,8 @@
 # 🚩 Table of contents
 
-[JUnit 4](#JUnit)
+[JUnit 4](#junit-4)
 
-[JUnit 5](#JUnit)
+[JUnit 5](#junit-5)
 
 [JVM annotations](#JVM-annotations)
 
