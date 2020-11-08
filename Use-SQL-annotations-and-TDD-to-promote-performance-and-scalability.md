@@ -207,7 +207,7 @@ By assessing and fixing some performance properties, we can promote performance 
 
 # Workflow including global performance checks
     
-If a functional property is broken during an iteration, you can temporarily disable the verification of the performance properties by adding _@FunctionalIteration_ on your test method. We try to do one thing at a time; that is to say, we fix the functional property, and after that, we check the performance properties.
+If a functional property is broken during an iteration, you can temporarily disable the verification of the performance properties by adding _@FunctionalIteration_ on your test method. We try to do one thing at a time; that is to say, we implement the functional behavior, and after that, we check the performance properties.
 
 We could temporarily disable the [global performance checks](SQL-annotations#configure-global-annotations) with the addition of @DisableGlobalAnnotations on the test method. _We have to explain why in the frame of a TDD workflow... Stay tuned!_
 
