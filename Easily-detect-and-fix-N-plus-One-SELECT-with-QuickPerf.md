@@ -70,7 +70,7 @@ The following SQL statements are then sent to the database:
     Params:[(2)]
 ```
 
-Because of the default EAGER fetch type, for each player a SELECT statement is executed to retrieve his team.
+Because of the default EAGER fetch type, the Java code sends a SELECT statement to the database to retrieve each player's team.
 
 ## N+1 select with a lazy fetch type...
 
