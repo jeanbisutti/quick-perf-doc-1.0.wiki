@@ -134,7 +134,7 @@ A [tool](https://chriswhocodes.com/vm-options-explorer.html) developed by [Chris
 | -------- |:--------------:|:-------------:|
 | value    | String           |JVM options  |
 
-# Verifies heap allocation
+# Verify heap allocation
 The following annotations use ByteWatcher under the hood:
 * https://github.com/danielshaya/ByteWatcher
 * https://www.javaspecialists.eu/archive/Issue232.html
