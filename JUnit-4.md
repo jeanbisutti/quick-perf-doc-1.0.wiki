@@ -21,7 +21,7 @@ To use it, you have to this dependency
   <scope>test</scope>
 </dependency>
 ```
-With this dependency, you have access to [core](Core-annotations) and [JVM](JVM-annotations) annotations.
+With this dependency, you have access to [core](Core-annotations) and [JVM](JVM-annotations) annotations, [*except the JVM profiling annotations*](JVM-annotations#Profile-or-check-your-JVM),.
 
 *Java code example with QuickPerfSpringRunner*
 ```java
