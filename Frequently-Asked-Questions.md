@@ -5,10 +5,10 @@ If you don't find the answer to your question, please explore the documentation 
 
 # General
 
-## QuickPerf annotations are not executed
+## QuickPerf annotations seem not executed
 Check that the test is a [QuickPerf test](QuickPerf-test).
 
-## Global annotations are not executed
+## Global annotations seem not executed
 Check that the class implementing `SpecifiableGlobalAnnotations` uses the `org.quickperf` package.
 
 💡 [What is a global annotation?](QuickPerf#annotation-scopes)
