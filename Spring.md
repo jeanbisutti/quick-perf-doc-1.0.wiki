@@ -15,7 +15,7 @@
 
 # JUnit 4
 
-**Add one of the following below.**
+**Add one of the following dependencies below.**
 
 **Spring 5**
 ```xml
