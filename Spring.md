@@ -218,8 +218,8 @@ You can't yet use QuickPerf annotations when Spring is used together with TestNG
  
 # Project examples
 
-[Springboot & Junit4](https://github.com/quick-perf/quickperf-examples/tree/master/springboot-junit5)
+[Spring Boot & Junit4](https://github.com/quick-perf/quickperf-examples/tree/master/springboot-junit5)
 
-[Springboot & Junit5](https://github.com/quick-perf/quickperf-examples/tree/master/springboot-junit5)
+[Spring Boot & Junit5](https://github.com/quick-perf/quickperf-examples/tree/master/springboot-junit5)
 
-[Springboot & Junit5 & Testcontainers](https://github.com/quick-perf/quickperf-examples/tree/master/tc-springboot-junit5)
+[Spring Boot & Junit5 & Testcontainers](https://github.com/quick-perf/quickperf-examples/tree/master/tc-springboot-junit5)
