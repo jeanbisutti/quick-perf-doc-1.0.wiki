@@ -5,6 +5,8 @@
 
 [SQL annotations](#SQL-annotations)<br>
 
+[Project examples](#SQL-annotations)
+
 # QuickPerfJUnitRunner
 
 *QuickPerfJUnitRunner* adds QuickPerf features to default JUnit runner. <br>
@@ -20,8 +22,6 @@ To use it, you have to this dependency
 </dependency>
 ```
 With this dependency, you have access to [core](Core-annotations) and [JVM](JVM-annotations) annotations.
-
-⚠️ If you use Gradle, please read [this](Gradle-users).
 
 *Java code example with QuickPerfSpringRunner*
 ```java
@@ -101,3 +101,7 @@ Look at the example below.
 
 }
 ```
+
+# Project examples
+[JVM & JUnit 4](https://github.com/quick-perf/quickperf-examples/tree/master/jvm-junit4)
+[Hibernate & JUnit 4](https://github.com/quick-perf/quickperf-examples/tree/master/hibernate-junit4)
