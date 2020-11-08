@@ -1,4 +1,4 @@
-⚠️ If you use Spring, please go [here](Spring).
+⚠️ **If you use Spring, please go [here](Spring).**
 
 # 🚩 Table of contents
 [QuickPerfJUnitRunner](#QuickPerfJUnitRunner)<br>
