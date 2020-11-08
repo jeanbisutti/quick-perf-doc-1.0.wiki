@@ -104,4 +104,5 @@ Look at the example below.
 
 # Project examples
 [JVM & JUnit 4](https://github.com/quick-perf/quickperf-examples/tree/master/jvm-junit4)
+
 [Hibernate & JUnit 4](https://github.com/quick-perf/quickperf-examples/tree/master/hibernate-junit4)
