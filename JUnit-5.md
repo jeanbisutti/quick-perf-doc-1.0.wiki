@@ -65,7 +65,7 @@ junit.jupiter.extensions.autodetection.enabled=true
 ```
 
 ## Dynamic Tests
-With JUnit 5, you can create a test method that creates other tests, this particular method is a test factory and it creates dynamic tests.
+With JUnit 5, you can create a test method that generates other tests, this particular method is a test factory and it creates dynamic tests.
 
 You can use Quickperf annotations on a test factory methods, be aware that in this case, 
 the annotation apply to all dynamic tests created by the test factory method, not on the test factory method on itself.
