@@ -266,7 +266,7 @@ Console:
 ```
 
 # Verify resident set size (RSS)
-<
+
 ## @MeasureRSS
 
 You can measure the [Resident Set Size (RSS)](https://en.wikipedia.org/wiki/Resident_set_size) with this annotation. <br><br>
