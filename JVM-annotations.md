@@ -9,7 +9,7 @@
 &nbsp;  &nbsp; [@HeapSize](#heapsize) &nbsp;|&nbsp; [@Xms](#xms) &nbsp;|&nbsp;[@Xmx](#xmx) &nbsp;|&nbsp; [@UseGC](#usegc)  &nbsp;|&nbsp; [@EnableGcLogging](#enablegclogging) &nbsp;|&nbsp; [@JvmOptions](#jvmoptions)
 
 
-[Verifies heap allocation](#Verifies-heap-allocation) <br>
+[Verify heap allocation](#Verify-heap-allocation) <br>
 &nbsp;  &nbsp; [@MeasureHeapAllocation](#measureheapallocation) &nbsp;|&nbsp;[@ExpectMaxHeapAllocation](#expectmaxheapallocation) &nbsp;|&nbsp; [@ExpectNoHeapAllocation](#expectnoheapallocation)
 
 [Dump the heap](#dump-the-heap) <br>
