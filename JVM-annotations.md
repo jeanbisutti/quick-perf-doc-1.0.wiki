@@ -14,7 +14,7 @@
 
 [Dump the heap](#dump-the-heap) <br>
 
-[Verifies resident set size (RSS)](#Verifies-resident-set-size-rss) <br>
+[Verify resident set size (RSS)](#Verify-resident-set-size-rss) <br>
 &nbsp;  &nbsp; [@MeasureRSS](#measurerss) &nbsp;|&nbsp; [@ExpectMaxRSS](#expectmaxrss)
 
 [Profile or check your JVM](#Profile-or-check-your-JVM) <br>
@@ -265,7 +265,7 @@ Console:
 👉 C:\Users\UserName\heap-dump.hprof
 ```
 
-# Verifies resident set size (RSS)
+# Verify resident set size (RSS)
 <
 ## @MeasureRSS
 
