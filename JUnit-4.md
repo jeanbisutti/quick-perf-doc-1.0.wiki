@@ -5,7 +5,7 @@
 
 [SQL annotations](#SQL-annotations)<br>
 
-[Project examples](#SQL-annotations)
+[Project examples](#project-examples)
 
 # QuickPerfJUnitRunner
 
