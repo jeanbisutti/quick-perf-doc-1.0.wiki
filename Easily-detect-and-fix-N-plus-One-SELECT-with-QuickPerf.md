@@ -137,7 +137,7 @@ Each time the `getName()` method is called, a SELECT... FROM Team statement is s
 # Why can N+1 selects can lead to a performance problem?
 *N+1* select antipattern can lead to many JDBC roundtrips in production and JDBC roundtrips are harmful for performance, as explained in [this paper](https://blog.jooq.org/2017/12/18/the-cost-of-jdbc-server-roundtrips/).
 
-Hereafter, we show that, with the help of QuickPerf, we can quickly detect and fix the the N+1 select antipattern from tests.
+Hereafter, we show that, with the help of QuickPerf, we can quickly detect and fix the N+1 select antipattern from tests.
 
 # Easily detect N+1 selects with QuickPerf
 
