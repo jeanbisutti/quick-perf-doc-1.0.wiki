@@ -2,7 +2,7 @@
 
 [What is an N+1 select?](#what-is-an-n1-select)<br>
 
-[Why N+1 selects can lead to a performance problem?](#why-n1-selects-can-lead-to-a-performance-problem)
+[Why can N+1 selects can lead to a performance problem?]
 
 [Easily detect N+1 selects with QuickPerf](#easily-detect-n1-selects-with-quickperf)<br>
 
