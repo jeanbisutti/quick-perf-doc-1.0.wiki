@@ -88,7 +88,7 @@ With Spring Boot 1, add the following dependency
 ```xml
 <dependency>
   <groupId>org.quickperf</groupId>
-  <artifactId>quick-perf-springboot1-starter</artifactId>
+  <artifactId>quick-perf-springboot1-sql-starter</artifactId>
   <version>1.0.0</version>
   <scope>test</scope>
 </dependency>
@@ -98,7 +98,7 @@ With Spring Boot 2, use this dependency
 ```xml
 <dependency>
   <groupId>org.quickperf</groupId>
-  <artifactId>quick-perf-springboot2-starter</artifactId>
+  <artifactId>quick-perf-springboot2-sql-starter</artifactId>
   <version>1.0.0</version>
   <scope>test</scope>
 </dependency>
