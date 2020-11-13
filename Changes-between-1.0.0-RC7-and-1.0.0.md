@@ -19,7 +19,7 @@
 
 ## SQL
 * Add automatic configuration advice: when something is not well configured to have working SQL annotations, QuickPerf displays configuration advice on the console [*@jeanbisutti*](https://github.com/jeanbisutti)
-* Add Spring Boot 1 and Spring Boot 2 starters to ease configuration [*@jeanbisutti*](https://github.com/jeanbisutti)
+* [Add Spring Boot 1 and Spring Boot 2 starters to ease configuration](./@Spring#spring-boot) [*@jeanbisutti*](https://github.com/jeanbisutti)
 * Add [ExpectJdbcQueryExecution](./@ExpectJdbcQueryExecution) and [ExpectMaxJdbcQueryExecution](./@ExpectMaxJdbcQueryExecution)  annotations [*@jeanbisutti*](https://github.com/jeanbisutti)
 * Add [DisableStatements](./@DisableStatements) and [EnableStatements](./@EnableStatements) annotations [*@jeanbisutti*](https://github.com/jeanbisutti)
 * Add [ExpectMaxInsert](./@ExpectMaxInsert) annotation [*@MrSnix*](https://github.com/MrSnix)
