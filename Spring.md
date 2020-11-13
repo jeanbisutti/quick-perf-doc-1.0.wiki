@@ -109,7 +109,7 @@ If something is missing for some tests using SQL annotations, the console will d
 Do you use @DataJpaTest? This annotation disables Spring auto-configuration.
 So, QuickPerf Spring auto-configuration is disabled.
 To allow QuickPerf to intercept the SQL queries, you have two possibilities: 
-1) Import QuickPerfSqlConfig class (recommended): 
+1) Import QuickPerfSqlConfig (recommended): 
 	import org.quickperf.spring.sql.QuickPerfSqlConfig;
 	...
 	@Import(QuickPerfSqlConfig.class)
