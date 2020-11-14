@@ -26,6 +26,7 @@
 * Add [ExpectMaxInsert](./@ExpectMaxInsert) annotation [*@MrSnix*](https://github.com/MrSnix)
 * Add [ExpectMaxDelete](./@ExpectMaxDelete) annotation [*@navkumar258*](https://github.com/navkumar258)
 * Add [ExpectMaxUpdate](./@ExpectMaxUpdate)  annotation [*@FTarfasse*](https://github.com/FTarfasse)
+* ExpectSelect and ExpectMaxSelect annotations: don't display N+1 select message if there are only the same selects [*@jeanbisutti*](https://github.com/jeanbisutti) 
 * Add suggestion to enable JDBC batching with Hibernate or Spring Boot [*@MrSnix*](https://github.com/MrSnix) & [*@jeanbisutti*](https://github.com/jeanbisutti) 
 * The error report now contains the database exception and the executed SQL if an improper SQL is executed. [*@jeanbisutti*](https://github.com/jeanbisutti) 
 * Add Javadoc to SQL annotations [*@FTarfasse*](https://github.com/FTarfasse)
