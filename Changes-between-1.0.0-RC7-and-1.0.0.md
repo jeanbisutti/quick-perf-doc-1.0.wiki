@@ -76,6 +76,7 @@
 
 ## SQL
 * Set default value from zero to one for ExpectSelect, ExpectInsert, ExpectUpdate, ExpectDelete, ExpectUpdatedColumn, and ExpectSelectedColumn annotations [*@jeanbisutti*](https://github.com/jeanbisutti)
+* DisableExactlySameSelects annotation renamed DisableSameSelects and EnableExactlySameSelects annotation renamed EnableSameSelects
 * Remove DisableCrossJoin and EnableCrossJoin annotations because modern databases replace the cross join [*@jeanbisutti*](https://github.com/jeanbisutti)
 * For ExpectMaxQueryExecutionTime annotation, the `value` and `unit` elements are replaced with a `thresholdInMilliSeconds` element. [See this commit](https://github.com/quick-perf/quickperf/commit/bbb561bd1eeeeab228e12688b14a571bfd9592b9)
 
