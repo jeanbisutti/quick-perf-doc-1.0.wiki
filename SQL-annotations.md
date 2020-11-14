@@ -13,7 +13,7 @@ To promote performance at the beginning of application development, we can
 * **Limit JDBC roundtrips**
   * [***Detect N+1 selects***](Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf) by using [@ExpectSelect](./@ExpectSelect), [@ExpectMaxSelect](./@ExpectMaxSelect) or [@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)<br> 
   * ***Detect JDBC batching disabled*** by using [@ExpectJdbcBatching](./@ExpectJdbcBatching)
-  * ***Detect the same selects*** by using [@DisableExactlySameSelects](./@DisableExactlySameSelects)
+  * ***Detect the same selects*** by using [@DisableSameSelects](./@DisableSameSelects)
 
      ***[Why limit JDBC roundtrips?](https://blog.jooq.org/2017/12/18/the-cost-of-jdbc-server-roundtrips/)***
 
@@ -91,8 +91,8 @@ For example, QuickPerf displays the following message when an N+1 select is pres
             <td> <a href="./@EnableStatements">@EnableStatements</a> </td>
        </tr>
        <tr>
-            <td> <a href="./@DisableExactlySameSelects">@DisableExactlySameSelects</a> </td>
-            <td> <a href="./@EnableExactlySameSelects">@EnableExactlySameSelects</a> </td>
+            <td> <a href="./@DisableSameSelects">@DisableSameSelects</a> </td>
+            <td> <a href="./@EnableSameSelects">@EnableSameSelects</a> </td>
        </tr>             
        <tr>
             <td> <a href="./@DisableSameSelectTypesWithDifferentParamValues">@DisableSameSelectTypesWithDifferentParamValues</a> </td>
@@ -117,8 +117,8 @@ For example, QuickPerf displays the following message when an N+1 select is pres
 |[@ExpectMaxSelect](./@ExpectMaxSelect)                                                    | Max SELECT number                                             |
 |[@ExpectSelectedColumn](./@ExpectSelectedColumn)                                          | Selected columns number                                       |
 |[@ExpectMaxSelectedColumn](./@ExpectMaxSelectedColumn)                                    | Max selected columns number                                   |
-|[@DisableExactlySameSelects](./@DisableExactlySameSelects)                                | Disables exactly same SELECT statements                        |
-|[@EnableExactlySameSelects](./@EnableExactlySameSelects)                                  | Enables exactly same SELECT statements                         |
+|[@DisableSameSelects](./@DisableSameSelects)                                | Disables exactly same SELECT statements                        |
+|[@EnableSameSelects](./@EnableSameSelects)                                  | Enables exactly same SELECT statements                         |
 |[@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)| Disables same SELECT statements with different parameter values|
 |[@EnableSameSelectTypesWithDifferentParamValues](./@EnableSameSelectTypesWithDifferentParamValues)  | Enables same SELECT statements with different parameter values |
 
@@ -194,7 +194,7 @@ We recommend to configure the following SQL global annotations:
 |[@ExpectJdbcBatching](./@ExpectJdbcBatching)                                              | JDBC batching is enabled                                      |
 |[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)                            | Max query execution time                                      |
 |[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                      | Disable like with leading wildcard                            |
-|[@DisableExactlySameSelects](./@DisableExactlySameSelects)                                  | Disable the same SELECT statements                    |
+|[@DisableSameSelects](./@DisableSameSelects)                                  | Disable the same SELECT statements                    |
 
 A _SqlAnnotationBuilder_ class is available to configure SQL global annotations easily.
 
@@ -226,7 +226,7 @@ public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
                 , // https://use-the-index-luke.com/sql/where-clause/searching-for-ranges/like-performance-tuning
                 disableLikeWithLeadingWildcard()
 
-                , disableExactlySameSelects()
+                , disableSameSelects()
 
                 // Not relevant with an in-memory database used for testing purpose
                 , expectMaxQueryExecutionTime( 30, TimeUnit.MILLISECONDS)
@@ -248,7 +248,7 @@ You can use the following annotations to disable the [recommended global annotat
 
 |Annotation                                                                              |Short description             |
 | ---------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
-|[@EnableExactlySameSelects](./@EnableExactlySameSelects)                                |Cancels behavior of [@DisableExactlySameSelects](./@DisableExactlySameSelects)                                |
+|[@EnableSameSelects](./@EnableSameSelects)                                |Cancels behavior of [@DisableExactlySameSelects](./@DisableSameSelects)                                |
 |[@EnableSameSelectTypesWithDifferentParamValues](./@EnableSameSelectTypesWithDifferentParamValues)|Cancels behavior of [@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)|
 |[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)                      |Cancels behavior of [@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                      |
 |[@ExpectJdbcBatching(batchSize=0)](./@ExpectJdbcBatching)                               |Cancels behavior of [@ExpectJdbcBatching](./@ExpectJdbcBatching)                                              |

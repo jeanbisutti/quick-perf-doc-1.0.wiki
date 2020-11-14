@@ -78,7 +78,7 @@ class SqlAnnotationsConfigs {
 			.perfRecorderClass(PersistenceSqlRecorder.class)
 			.perfMeasureExtractor(HasExactlySameSelectExtractor.INSTANCE)
 			.perfIssueVerifier(HasExactlySameSelectVerifier.INSTANCE)
-			.build(DisableExactlySameSelects.class);
+			.build(DisableSameSelects.class);
       // ...
 }
 ```
