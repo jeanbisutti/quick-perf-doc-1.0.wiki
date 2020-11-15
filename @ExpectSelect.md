@@ -1,4 +1,6 @@
-Verifies the number of SELECT statements. <br>
+Verifies the number of SELECT statements.
+
+See also the [ExpectMaxSelect](./@ExpectMaxSelect) annotation.
 
 ### :wrench: Elements 
 |Name      |Type | Meaning                   | Default value  |

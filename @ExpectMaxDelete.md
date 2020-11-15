@@ -1,4 +1,7 @@
 With this annotation, the test will fail if the number of DELETE statements is greater than expected. 
+
+See also the [ExpectDelete](./@ExpectDelete) annotation.
+
 ### :wrench: Elements 
 |Name      |Type | Meaning                   | Default value  |
 | -------- |:---:|:-------------------------:|:--------------:|

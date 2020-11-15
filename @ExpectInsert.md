@@ -1,5 +1,7 @@
 Verifies the number of INSERT statements.
 
+See also the [ExpectMaxInsert](./@ExpectMaxInsert) annotation.
+
 ### :wrench: Elements 
 |Name      |Type | Meaning                   | Default value  |
 | -------- |:---:|:-------------------------:|:--------------:|
