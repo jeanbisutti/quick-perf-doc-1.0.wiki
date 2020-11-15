@@ -7,8 +7,13 @@
 [@FunctionalIteration](#FunctionalIteration) <br><br>
 [@DebugQuickPerf](#DebugQuickPerf) <br><br>
 [Configure core annotations with a global scope](#Configure-core-annotations-with-a-global-scope)
+
 ## @MeasureExecutionTime
 Measures the execution time of the test method.
+
+⚠️ *Be cautious  with time measurement results. It is a rough and first level result. Data has no meaning below the ~second/millisecond. JIT warm-up, GC, or [safe points](https://loonytek.com/2020/01/20/long-jvm-pauses-without-gc/) can impact the measure and its reproducibility. We recommend [JMH](https://openjdk.java.net/projects/code-tools/jmh/) to do more in-depth experiments.* 
+
+See also [ExpectMaxExecutionTime](#ExpectMaxExecutionTime) annotation.
 
 ### :mag_right: Example
 
@@ -24,16 +29,15 @@ On the console:
 [QUICK PERF] Execution time of the test method: 5 s 289 ms (5 289 245 600 ns)
 ```
 
-⚠️ *Be cautious  with time measurement results. It is a rough and first level result. Data has no meaning below the ~second/millisecond. JIT warm-up, GC, or [safe points](https://loonytek.com/2020/01/20/long-jvm-pauses-without-gc/) can impact the measure and its reproducibility. We recommend [JMH](https://openjdk.java.net/projects/code-tools/jmh/) to do more in-depth experiments.* 
-
-
 ## @ExpectMaxExecutionTime
 
 The test will fail if the execution time exceeds the maximum expected.
 
-It can be useful to [configure _@ExpectMaxExecutionTime_ with a global scope](Core-annotations#mag_right-example-3).
+It can be useful to [configure _@ExpectMaxExecutionTime_ with a global scope](#configure-core-annotations-with-a-global-scope).
 
 ⚠️ *Be cautious  with time measurement results. It is a rough and first level result. Data has no meaning below the ~second/millisecond. JIT warm-up, GC, or [safe points](https://loonytek.com/2020/01/20/long-jvm-pauses-without-gc/) can impact the measure and its reproducibility. We recommend [JMH](https://openjdk.java.net/projects/code-tools/jmh/) to do more in-depth experiments.* 
+
+See also [MeasureExecutionTime](#MeasureExecutionTime) annotation.
 
 ### :wrench: Elements
 |Name          |Type    | Meaning                 | Default value |
@@ -96,8 +100,6 @@ Disables QuickPerf annotations having a [global scope](QuickPerf#annotation-scop
 ## @DisableQuickPerf
 Disables all QuickPerf annotations on every [scope](QuickPerf#annotation-scopes) (test, method, global).
 
-<code>FunctionalIteration</code> and <code>FunctionalIteration</code> do the same thing.
-
 ### :wrench: Elements
 |Name     |Type    | Meaning                                                        | Default value  |
 | --------|:------:|:---------------------------------------------------------------|:--------------:|
@@ -105,11 +107,10 @@ Disables all QuickPerf annotations on every [scope](QuickPerf#annotation-scopes)
 
 ## @FunctionalIteration
 
-The <code>FunctionalIteration</code> annotation shows we are implementing the functional, not performance-related behavior. A typical use case is the development of a new feature. First, this annotation allows us to focus on the
-implementation of functional behavior by disabling global annotations. In a second step, we remove it to re-enable
+The <code>FunctionalIteration</code> annotation shows we are implementing the functional, not performance-related behavior. A typical use case is the development of a new feature. First, this annotation allows us to focus on the implementation of functional behavior by disabling global annotations. In a second step, we remove it to re-enable
 global annotations. Later on, we may also add other QuickPerf annotations on the test method.
 
-<code>FunctionalIteration</code> and <code>FunctionalIteration</code> do the same thing.
+FunctionalIteration and [@DisableQuickPerf](#DisableQuickPerf) annotations both disables QuickPerf annotations. ***FunctionalIteration  helps to describe clearly that we want to work on the functionnal behavior first.***
 
 ## @DebugQuickPerf
 
