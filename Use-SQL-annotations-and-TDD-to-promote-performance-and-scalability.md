@@ -14,7 +14,7 @@ TDD is about, from [@mirjam_diala](https://twitter.com/mirjam_diala):
 
 ![](https://pbs.twimg.com/media/EQFLqoVUUAAH3tO?format=jpg&name=small)
 
-At first, we will implement business, functionnal, behavior with the help of *Test-Driven Development* (TDD). In a second step, we will use TDD to implement some persistence performance properties.
+At first, we will implement business, functional, behavior with the help of *Test-Driven Development* (TDD). In a second step, we will use TDD to implement some persistence performance properties.
 
 
 ![](https://github.com/quick-perf/doc/blob/master/doc/images/TDD.jpg)
