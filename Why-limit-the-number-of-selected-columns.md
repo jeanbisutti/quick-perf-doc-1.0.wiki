@@ -7,3 +7,5 @@ Also, unwanted columns can prevent some [index-only scans](https://use-the-index
 You invite you to view [a part of this talk from Lukas Eder and Vlad Mihacea (_to 56:00_)](https://vimeo.com/267560432#t=52m47s). It explains some negative impacts of selected too many columns.
 
 When you need some specific read-only data, as could be the case with DTOs, it is recommended to project the necessary columns.  Examples can be found [here](https://vladmihalcea.com/the-best-way-to-map-a-projection-query-to-a-dto-with-jpa-and-hibernate/) or [here](https://github.com/AnghelLeonard/Hibernate-SpringBoot) to do this with JPA, Hibernate, or Spring.
+
+With the [ExpectSelectedColumn](./@ExpectSelectedColumn) QuickPerf annotation, we can quickly check the number of selected columns. 
