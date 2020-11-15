@@ -57,7 +57,7 @@ On the console:
 ## @DisplayAppliedAnnotations
 Displays applied QuickPerf annotations in the console.<br><br>
 Displays all applied QuickPerf annotations.<br><br>
-An annotation can have three [scopes](QuickPerf#Use-QuickPerf-annotations) (*global*, *test class*, *test method*). _@DisplayAppliedAnnotations_ is useful to see which annotations are applied on a test method.
+An annotation can have three [scopes](QuickPerf#Use-QuickPerf-annotations) (*global*, *test class*, *test method*). _@DisplayAppliedAnnotations_ is useful to see which annotations are applied to a test method.
 
 ### :mag_right: Example
 ```java
