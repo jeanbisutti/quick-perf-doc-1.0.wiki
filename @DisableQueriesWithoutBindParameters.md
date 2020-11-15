@@ -10,3 +10,31 @@ In the case of skewed data, sharing a query execution plan with several executio
 We recommend configuring _DisableQueriesWithoutBindParameters_ annotation with a [global scope](QuickPerf#annotation-scopes) to prevent SQL injections and because, most of the time, bind parameters have a positive effect on performance.
 
 You can disable the global scope _DisableQueriesWithoutBindParameters_ by adding [_EnableQueriesWithoutBindParameters_](./@EnableQueriesWithoutBindParameters) annotation on specific methods.
+
+### :mag_right: Example
+Configuration of _DisableQueriesWithoutBindParameters_ with a [global scope](QuickPerf#annotation-scopes).
+
+⚠️ *The class implementing `SpecifiableGlobalAnnotations` has to be in the `org.quickperf` package.*
+
+```java
+package org.quickperf;
+
+import org.quickperf.config.SpecifiableGlobalAnnotations;
+import org.quickperf.sql.annotation.SqlAnnotationBuilder;
+
+import java.lang.annotation.Annotation;
+import java.util.Arrays;
+import java.util.Collection;
+
+public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
+
+    public Collection<Annotation> specifyAnnotationsAppliedOnEachTest() {
+
+        return Arrays.asList(
+                SqlAnnotationBuilder.disableQueriesWithoutBindParameters()
+        );
+
+    }
+
+}
+```
