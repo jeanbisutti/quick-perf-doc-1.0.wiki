@@ -100,8 +100,6 @@ Disables QuickPerf annotations having a [global scope](QuickPerf#annotation-scop
 ## @DisableQuickPerf
 Disables all QuickPerf annotations on every [scope](QuickPerf#annotation-scopes) (test, method, global).
 
-<code>FunctionalIteration</code> and <code>FunctionalIteration</code> do the same thing.
-
 ### :wrench: Elements
 |Name     |Type    | Meaning                                                        | Default value  |
 | --------|:------:|:---------------------------------------------------------------|:--------------:|
@@ -109,11 +107,10 @@ Disables all QuickPerf annotations on every [scope](QuickPerf#annotation-scopes)
 
 ## @FunctionalIteration
 
-The <code>FunctionalIteration</code> annotation shows we are implementing the functional, not performance-related behavior. A typical use case is the development of a new feature. First, this annotation allows us to focus on the
-implementation of functional behavior by disabling global annotations. In a second step, we remove it to re-enable
+The <code>FunctionalIteration</code> annotation shows we are implementing the functional, not performance-related behavior. A typical use case is the development of a new feature. First, this annotation allows us to focus on the implementation of functional behavior by disabling global annotations. In a second step, we remove it to re-enable
 global annotations. Later on, we may also add other QuickPerf annotations on the test method.
 
-<code>FunctionalIteration</code> and <code>FunctionalIteration</code> do the same thing.
+FunctionalIteration and [@DisableQuickPerf](#DisableQuickPerf) annotations both disables QuickPerf annotations. ***FunctionalIteration  helps to describe clearly that we want to work on the functionnal behavior first.***
 
 ## @DebugQuickPerf
 
