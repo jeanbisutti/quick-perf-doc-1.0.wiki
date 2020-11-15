@@ -33,7 +33,7 @@ On the console:
 
 The test will fail if the execution time exceeds the maximum expected.
 
-It can be useful to [configure _@ExpectMaxExecutionTime_ with a global scope](Core-annotations#mag_right-example-3).
+It can be useful to [configure _@ExpectMaxExecutionTime_ with a global scope](#configure-core-annotations-with-a-global-scope).
 
 ⚠️ *Be cautious  with time measurement results. It is a rough and first level result. Data has no meaning below the ~second/millisecond. JIT warm-up, GC, or [safe points](https://loonytek.com/2020/01/20/long-jvm-pauses-without-gc/) can impact the measure and its reproducibility. We recommend [JMH](https://openjdk.java.net/projects/code-tools/jmh/) to do more in-depth experiments.* 
 
