@@ -2,6 +2,13 @@ The ExpectMaxJdbcQueryExecution annotation verifies the maximum number of JDBC q
 
 Each JDBC execution triggers one or several JDBC roundtrips. For example, if a SELECT statement returns a row number greater than JDBC fetch size, the retrieval of all rows will need several JDBC roundtrips.
 
+See also the [ExpectJdbcQueryExecution](./@ExpectJdbcQueryExecution) annotation.
+
+### :wrench: Elements 
+|Name      |Type | Meaning                 | Default value |
+| -------- |:---:|:-----------------------:|:-------------:|
+| value    | int |Max JDBC query execution |        0      |
+
 ### :mag_right: Example
 ```java
     @ExpectMaxJdbcQueryExecution(2)
