@@ -73,6 +73,7 @@
    <scope>test</scope>
 </dependency>
 ```
+These dependencies are also moved to `org.quickperf.jvm.jfr.annotation` package. 
 
 ## SQL
 * Set default value from zero to one for ExpectSelect, ExpectInsert, ExpectUpdate, ExpectDelete, ExpectUpdatedColumn, and ExpectSelectedColumn annotations [*@jeanbisutti*](https://github.com/jeanbisutti)
