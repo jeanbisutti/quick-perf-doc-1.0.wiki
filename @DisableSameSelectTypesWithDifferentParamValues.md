@@ -4,7 +4,7 @@ This annotation can reveal some [N+1 selects](Easily-detect-and-fix-N-plus-One-S
 You can disable the annotation at method level with [EnableSameSelectTypesWithDifferentParamValues](./@EnableSameSelectTypesWithDifferentParamValues) annotation.
 
 ### :mag_right: Example
-A test using this annotation and generating the statements below will fail with _DisableSameSelectTypesWithDifferentParamValues_ annotation.
+A test using the _DisableSameSelectTypesWithDifferentParamValues_ annotation and generating the statements below will fail.
 
 ```sql
     select
