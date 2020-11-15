@@ -51,7 +51,8 @@ JVM OPTIONS
 
 # Configure your test JVM
 ## @HeapSize
-With this annotation, the test is executed in a specific JVM having the given heap size.
+This annotation makes the test executed in a specific JVM with the given heap size.
+
 ### :wrench: Elements
 |Name      |Type           | Meaning                  |
 | -------- |:--------------:|--------------------------|
@@ -65,7 +66,7 @@ With this annotation, the test is executed in a specific JVM having the given he
 ### :bulb: [Fixing maximum heap size as a threshold test](Fixing-maximum-heap-size-as-a-threshold-test)
 
 ## @Xms
-With this annotation, the test is executed in a specific JVM having the given initial and minimum heap size value.
+This annotation makes the test executed in a specific JVM having the given initial and minimum heap size value.
 ### :wrench: Elements
 |Name      |Type           | Meaning                            |
 | -------- |:--------------:|------------------------------------|
@@ -76,7 +77,8 @@ With this annotation, the test is executed in a specific JVM having the given in
    @Xms(value = 20, unit = AllocationUnit.MEGA_BYTE)
   ```
 ## @Xmx
-With this annotation, the test is executed in a specific JVM having the given maximum heap size value.
+This annotation  annotation makes the test executed in a specific JVM having the given maximum heap size value.
+
 ### :wrench: Elements
 |Name      |Type           | Meaning                 |
 | -------- |:--------------:|-------------------------|
@@ -91,7 +93,7 @@ With this annotation, the test is executed in a specific JVM having the given ma
 
 ## @UseGC 
 
-To specify a GC type.
+This annotation makes the test executed in a specific JVM with the given Garbage Collector (GC).
 
 ### :wrench: Elements
 |Name      |Type                       | Meaning    | Default value |
@@ -111,9 +113,9 @@ The following GC types are available:
 
 ## @EnableGcLogging
 
-To enable GC logging.
+This annotation enables GC logging.
 
-The path of the GC log file is displayed in the console:
+The path of the GC log file is displayed on the console:
 ```
 GC log file: C:\Users\JEANBI~1\AppData\Local\Temp\QuickPerf-1127741195724299919\gc.log
 ```
@@ -125,7 +127,7 @@ This file can be analysed with the help of a GC log analyzer:
 * ...
 
 ## @JvmOptions
-With this annotation, the test is executed in a specific JVM having the given JVM options.
+This annotation makes the test executed in a specific JVM having the given JVM options.
 
 A [tool](https://chriswhocodes.com/vm-options-explorer.html) developed by [Chris Newland](https://github.com/chriswhocodes) can be used to explore the available JVM options.
 
@@ -141,14 +143,13 @@ The following annotations use ByteWatcher under the hood:
 
 ⚠️  *They measure heap allocation of the test method thread*.
 
-You can  for example use @MeasureHeapAllocation and @ExpectMaxHeapAllocation to check the heap allocation cost of a large data structure (containing 1 000 000 elements for example) .<br>
+For example, you can use _MeasureHeapAllocation_ and _ExpectMaxHeapAllocation_ annotations to check the heap allocation cost of a large data structure (e.g., 1 000 000 elements).
 
-@ExpectNoHeapAllocation can be used to Verifies that the tested code does not allocate on heap.
-
+You can use _ExpectNoHeapAllocation_ annotation to verify that the tested code does not allocate on the heap.
 
 ## @MeasureHeapAllocation
-You can measure heap allocation with this annotation. <br><br>
-The measured allocation is displayed in the console.
+
+This annotation measures the heap allocation of the test method thread and displays it on the console.
 
 ### :wrench: Elements
 |Name      |Type           | Meaning                  | Default value |
@@ -163,9 +164,6 @@ public class ClassWithMethodAnnotatedWithMeasureAllocation {
 
     @MeasureHeapAllocation
     @JvmOptions("-XX:+UseCompressedOops -XX:+UseCompressedClassPointers")
-    // Heap allocation value depends on UseCompressedOops and UseCompressedClassPointers.
-    // QuickPerf works with JDK >= 7u40 where UseCompressedOops is enabled by default.
-    // UseCompressedClassPointers was introduced in JDK 8 and is enabled by default.
     @Test
     public void array_list_with_size_100_should_allocate_440_bytes() {
         // java.util.ArrayList: 24 bytes
@@ -208,7 +206,8 @@ public class TestClass {
 ```
 
 ## @ExpectMaxHeapAllocation
-With this annotation, the test will fail if heap allocation is greater than expected.
+
+This annotation makes the test fail if the heap allocation of the test method thread is greater than expected.
 
 ### :wrench: Elements
 |Name      |Type           | Meaning          | 
@@ -225,7 +224,7 @@ With this annotation, the test will fail if heap allocation is greater than expe
     }
   ```
 ## @ExpectNoHeapAllocation
-With this annotation, the test will fail if heap allocation is detected.
+This annotation makes the test fail if the test thread allocates on the heap.
 
 # Dump the heap
 
@@ -270,8 +269,7 @@ Console:
 ## @MeasureRSS
 
 You can measure the [Resident Set Size (RSS)](https://en.wikipedia.org/wiki/Resident_set_size) with this annotation. <br><br>
-The measured RSS is displayed in the console.
-
+The measured RSS is displayed on the console.
 
 ⚠️ _Today this annotation only woks on Linux. You can work on this [issue](https://github.com/quick-perf/quickperf/issues/56) to make the RSS annotations work on MacOS._
 
@@ -282,7 +280,7 @@ The measured RSS is displayed in the console.
 
 ## @ExpectMaxRSS
 
-With this annotation, the test will fail if the [Resident Set Size (RSS)](https://en.wikipedia.org/wiki/Resident_set_size)   is greater than expected.
+This annotation will make the test fail if the [Resident Set Size (RSS)](https://en.wikipedia.org/wiki/Resident_set_size)is greater than expected.
 
 ⚠️ _Today this annotation only woks on Linux. You can work on this [issue](https://github.com/quick-perf/quickperf/issues/56) to make the RSS annotations work on MacOS._
 
@@ -321,7 +319,7 @@ To profile the JVM with the [JDK Flight Recorder](https://en.wikipedia.org/wiki/
 
 The console displays the path to the recording file. You can open this file with JDK Mission Control.
 
- @ProfileJvm also displays some JVM profiling data (GC times, heap allocation estimation, exception numbers, ...) in standard output.
+_ProfileJvm_ annotation also displays some JVM profiling data (GC times, heap allocation estimation, exception numbers, ...) in standard output.
 
 ### :bulb: Where to find Java Mission Control (JMC)?
 
