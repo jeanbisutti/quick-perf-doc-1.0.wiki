@@ -1,4 +1,4 @@
-Verifies that insert, delete and update statements are processed in JDBC batches having *batchSize* elements.
+Verifies that insert, delete and update statements are processed though JDBC batches with *batchSize* elements.
 
 Batching  of inserts, updates and deletes statements allows to reduce the number of [roundtrips to the database which can dramatically impact application performance](https://blog.jooq.org/2017/12/18/the-cost-of-jdbc-server-roundtrips/).
 
