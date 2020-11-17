@@ -9,7 +9,7 @@
 [Available SQL annotations](#Available-SQL-annotations)<br>
 
 # How to promote performance with SQL annotations?
-To promote performance at the beginning of application development, we can
+To promote performance at the beginning of application development, you can
 * **Limit JDBC roundtrips**
   * [***Detect N+1 selects***](Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf) by using [@ExpectSelect](./@ExpectSelect), [@ExpectMaxSelect](./@ExpectMaxSelect) or [@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)<br> 
   * ***Detect JDBC batching disabled*** by using [@ExpectJdbcBatching](./@ExpectJdbcBatching)
@@ -56,7 +56,7 @@ For example, QuickPerf displays the following message when an N+1 select is pres
 # Guidelines to use the SQL annotations
 [Configure global annotations](#Configure-global-annotations)<br>
 
-[Cancel the behavior of global annotations at the method level](#Cancel-the-behavior-of-global-annotations-at-the-method-level)<br>
+[Disable global annotations at the method level](#Disable-global-annotations-at-the-method-level)<br>
 
 [Apply SQL annotations on methods](#apply-sql-annotations-on-test-methods)<br>
 
@@ -65,23 +65,23 @@ For example, QuickPerf displays the following message when an N+1 select is pres
 
 ## Configure global annotations
 
-Annotations with a [*global scope*](QuickPerf#annotation-scopes), also called *global annotations*, apply to each test.
+You may want to quickly promote performance without adding some SQL annotation on each test method. Or, let's suppose that you add QuickPerf to an application having automatic tests. 
 
-Let's suppose that we add QuickPerf to an application having automatic tests. Configuring global annotations can allow us to detect some performance bottlenecks rapidly. 
+Annotations with a [*global scope*](QuickPerf#annotation-scopes), also called *global annotations*, apply to each test. Configuring SQL global annotations can allow you to detect and fix some performance-sensitive properties promptly.
 
-We recommend to configure the following SQL global annotations:
+We recommend configuring the following SQL global annotations:
 
 |Annotation                                                                                          |Short description                                              |
 | ---------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
-|[@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)| Disable same SELECT statements with different parameter values => **_N+1 select detection_**|
+|[@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)| Disable same SELECT statements with different parameter values => **_[N+1 select detection]((Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf))_**|
 |[@ExpectJdbcBatching](./@ExpectJdbcBatching)                                                        | JDBC batching is enabled                                      |
 |[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)                                      | Max query execution time                                      |
 |[@DisableStatements](./@DisableStatements)                                                          | Disables java.sql.Statement                                   |
+|[@DisableStatements](./@DisableStatements)                                                          | Disables java.sql.Statement                                   |
 |[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters)                      | Disables queries without bind variables                       |
 |[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                                | Disable like with leading wildcard                            |
-|[@DisableSameSelects](./@DisableSameSelects)                                                        | Disable the same SELECT statements                            |
 
-A _SqlAnnotationBuilder_ class allow you to configure SQL global annotations easily.
+A _SqlAnnotationBuilder_ class allows you to configure SQL global annotations easily.
 
 
 ### :mag_right: Java code of recommended SQL global annotations
@@ -117,8 +117,6 @@ public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
                 // https://use-the-index-luke.com/sql/where-clause/searching-for-ranges/like-performance-tuning
               , disableLikeWithLeadingWildcard()
 
-              , disableSameSelects()
-
                 // Not relevant with an in-memory database used for testing purpose
               , expectMaxQueryExecutionTime( 30)
 
@@ -133,41 +131,47 @@ public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
 }
 ```
 
-## Cancel the behavior of global annotations at the method level
+## Disable global annotations at the method level
 
-In some specific cases, you may want to disable some global annotations.
+### Disable some recommended global annotations
 
-You can use the following annotations to disable the [recommended global annotations](#Configure-global-annotations) for some test methods: 
+In some specific cases, you may want to disable some global annotations. You can use the following annotations to disable some [recommended global annotations](#Configure-global-annotations) for some test methods: 
 
 |Annotation                                                                                        |Short description                                                                                                       |
 | -------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
-|[@EnableSameSelects](./@EnableSameSelects)                                                        |Cancels behavior of [@DisableExactlySameSelects](./@DisableSameSelects)                                                 |
 |[@EnableSameSelectTypesWithDifferentParamValues](./@EnableSameSelectTypesWithDifferentParamValues)|Cancels behavior of [@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)|
-|[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)                                |Cancels behavior of [@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                                |
 |[@ExpectJdbcBatching(batchSize=0)](./@ExpectJdbcBatching)                                         |Cancels behavior of [@ExpectJdbcBatching](./@ExpectJdbcBatching)                                                        |
+|[@EnableStatements](./@EnableStatements)                                                          |Cancels behavior of [@DisableStatements](./@DisableStatements)                                                          |
+|[@EnableQueriesWithoutBindParameters](./@EnableQueriesWithoutBindParameters)                      |Cancels behavior of [@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters)                      |
+|[@EnableLikeWithLeadingWildcard](./@EnableLikeWithLeadingWildcard)                                |Cancels behavior of [@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                                |
 
-Suppose you are developing a new feature, perhaps with the help of *Test-Driven Development (TDD)*. The test may fail because the business property does not work. The test may also fail because of performance-related properties. To do one step at a time, you can _temporarily_ disable global annotations by applying [@FunctionalIteration](core-annotations#disablequickperf), or [@DisableQuickPerf](core-annotations#disablequickperf), or [@DisableGlobalAnnotations](core-annotations#disableglobalannotations) at the method level.
+
+### Temporarily disable the global annotations
+Suppose you are developing a new feature, perhaps with the help of *Test-Driven Development (TDD)*. The test may fail because the business property does not work. 
+The test may also fail because of failing performance-related properties. 
+We think it is easier to focus on the business behavior (the functional property) and, after to work on performance-related properties, to do one step at a time.
+You can _temporarily_ disable QuickPerf global annotations by applying [@FunctionalIteration](core-annotations#disablequickperf), or [@DisableQuickPerf](core-annotations#disablequickperf), or [@DisableGlobalAnnotations](core-annotations#disableglobalannotations) at the method level.
 
 ## Apply SQL annotations on test methods
 
-In addition to the performance properties verified by the global annotations, you can check others for some test methods..
+In addition to the performance properties verified by the global annotations, you can check others for some test methods.
 
-The annotations added on the test methods can help to document the code. For example, by reading ```@ExpectSelect(1)``` annotation applied on a test method, we know that we expect exactly one select sent to the database.
+The annotations added to the test methods can help to document the code. For example, by reading ```@ExpectSelect(1)``` annotation applied on a test method, you know that you expect exactly one select sent to the database.
 
-Among all the SQL annotations, we recommend using the following on test methods: 
+Among all the SQL annotations, we suggest using the following ones on the test methods: 
 
 |Annotation                                                    |Short description            |
 | -------------------------------------------------------------|-----------------------------|
 |[@ExpectJdbcQueryExecution](./@ExpectJdbcQueryExecution)      | JDBC query execution number |
-|[@ExpectSelect](./@ExpectSelect)                              | SELECT number               |
-|[@ExpectMaxSelect](./@ExpectMaxSelect)                        | Max SELECT number           |
+|[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)| Max query execution time    |                                 
 |[@ExpectSelectedColumn](./@ExpectSelectedColumn)              | Selected columns number     |
+|[@ExpectUpdatedColumn](./@ExpectUpdatedColumn)                | Updated columns number|
 |[@ExpectMaxSelectedColumn](./@ExpectMaxSelectedColumn)        | Max selected columns number |
+|[@ExpectMaxUpdatedColumn](./@ExpectMaxUpdatedColumn)          | Max updated columns         |
+|[@ExpectSelect](./@ExpectSelect)                              | SELECT number               |
 |[@ExpectInsert](./@ExpectInsert)                              | INSERT number               |
 |[@ExpectUpdate](./@ExpectUpdate)                              | UPDATE number               |
-|[@ExpectMaxUpdatedColumn](./@ExpectMaxUpdatedColumn)          | Max updated columns         |
 |[@ExpectDelete](./@ExpectDelete)                              | DELETE number               |
-|[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)| Max query execution time    |                                 
 
 ## Test early, test often
 
@@ -272,8 +276,8 @@ _Documentation under progress_
 | ---------------------------------------------------|---------------------------|
 |[@ExpectUpdate](./@ExpectUpdate)                    | UPDATE number             |
 |[@ExpectMaxUpdate](./@ExpectMaxUpdate)              | Max UPDATE number         |
-|[@ExpectMaxUpdatedColumn](./@ExpectMaxUpdatedColumn)| Updated columns number    |
-|[@ExpectUpdatedColumn](./@ExpectUpdatedColumn)      | Max updated columns number|
+|[@ExpectUpdatedColumn](./@ExpectUpdatedColumn)      | Updated columns number|
+|[@ExpectMaxUpdatedColumn](./@ExpectMaxUpdatedColumn)| Max updated columns number    |
 
 ## Debug
 
