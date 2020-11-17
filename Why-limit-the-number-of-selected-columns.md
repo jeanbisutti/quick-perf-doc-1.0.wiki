@@ -1,6 +1,6 @@
 Selected columns that you don't need can impact performance, particularly when you select all columns.<br>
 
-Not selecting everything can save memory on the database and JVM sides and reduce IO between the JVM and the database.
+Not selecting everything can save memory in the database and JVM sides and reduce IO between the JVM and the database.
 
 Also, unwanted columns can prevent some [index-only scans](https://use-the-index-luke.com/sql/clustering/index-only-scan-covering-index) that avoid table access, saving a lot of IO. [Preventing index-only scans can seriously limit performance](https://use-the-index-luke.com/blog/2013-08/its-not-about-the-star-stupid).<br>
 
