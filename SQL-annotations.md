@@ -113,7 +113,7 @@ public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
                 // https://stackoverflow.com/questions/27697810/hibernate-disabled-insert-batching-when-using-an-identity-identifier
                , expectJdbcBatching()
 
-                , // https://use-the-index-luke.com/sql/where-clause/searching-for-ranges/like-performance-tuning
+                // https://use-the-index-luke.com/sql/where-clause/searching-for-ranges/like-performance-tuning
                , disableLikeWithLeadingWildcard()
 
                 , disableSameSelects()
