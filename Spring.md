@@ -121,7 +121,27 @@ To allow QuickPerf to intercept the SQL queries, you have two possibilities:
 
 ## Spring without Spring Boot
 
-Import `org.quickperf.spring.sql.QuickPerfSqlConfig` configuration.
+With Spring 4 add
+```xml
+<dependency>
+  <groupId>org.quickperf</groupId>
+  <artifactId>quick-perf-sql-spring4</artifactId>
+  <version>1.0.0</version>
+  <scope>test</scope>
+</dependency>
+```
+
+With Spring 5 add
+```xml
+<dependency>
+  <groupId>org.quickperf</groupId>
+  <artifactId>quick-perf-sql-spring5</artifactId>
+  <version>1.0.0</version>
+  <scope>test</scope>
+</dependency>
+```
+
+Import `org.quickperf.spring.sql.QuickPerfSqlConfig` configuration on the test class.
 
 ### :mag_right: Example
 ```java
