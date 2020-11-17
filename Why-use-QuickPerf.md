@@ -3,7 +3,7 @@ QuickPerf is a testing library for Java to quickly evaluate and improve some per
 * SQL suggestions (_Hibernate_, _Spring_, _..._) and JVM profiling helping to improve some performance-related properties
 * Non-regression tests on some performance-related properties
 * Work with JUnit 4, JUnit 5, TestNG, Spring, Hibernate, ...
-* Encounter a perf issue? You found the root cause? N+1 select? High memory allocation with a batch?
+* Do you have a perf issue? Do you find the root cause? An N+1 select? A high memory allocation with a batch?
   Create a non-regression on the root cause to avoid it later.
 
 Early feedback on some performance-related properties during development or from Continuous Integration
