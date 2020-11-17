@@ -76,6 +76,7 @@
 These dependencies are also moved to `org.quickperf.jvm.jfr.annotation` package. 
 
 ## SQL
+* `SqlAnnotationBuilder.disableSameSelectTypesWithDifferentParams()` renamed  `SqlAnnotationBuilder.disableSameSelectTypesWithDifferentParamValues()` [*@jeanbisutti*](https://github.com/jeanbisutti)
 * Set default value from zero to one for ExpectSelect, ExpectInsert, ExpectUpdate, ExpectDelete, ExpectUpdatedColumn, and ExpectSelectedColumn annotations [*@jeanbisutti*](https://github.com/jeanbisutti)
 * DisableExactlySameSelects annotation renamed DisableSameSelects and EnableExactlySameSelects annotation renamed EnableSameSelects [*@jeanbisutti*](https://github.com/jeanbisutti)
 * Remove DisableCrossJoin and EnableCrossJoin annotations because modern databases replace the cross join [*@jeanbisutti*](https://github.com/jeanbisutti)
