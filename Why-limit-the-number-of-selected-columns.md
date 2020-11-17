@@ -1,4 +1,4 @@
-Selected columns that you don't need can impact performances, particularly when you select all columns.<br>
+Selected columns that you don't need can impact performance, particularly when you select all columns.<br>
 
 Not selected everything can save memory on the database and JVM sides and reduce IO between the JVM and the database.
 
