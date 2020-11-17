@@ -27,7 +27,6 @@ To promote performance at the beginning of application development, we can
 
 * ...
 
-⚠️ *Do little configuration described in [**Quickstart**](#Quickstart) before using SQL annotations.*
 
 # Quickstart
 ## Configure QuickPerf for SQL annotations
