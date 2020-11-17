@@ -5,6 +5,9 @@ If you don't find the answer to your question, please explore the documentation 
 
 # General
 
+## Why use QuickPerf?
+ Explanations [here](Why-use-QuickPerf).
+
 ## QuickPerf annotations seem not executed
 Check that the test is a [QuickPerf test](QuickPerf-test).
 
