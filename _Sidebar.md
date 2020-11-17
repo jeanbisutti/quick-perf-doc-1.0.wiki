@@ -16,7 +16,6 @@
 ### **How to**
 :point_right: &nbsp;**[Detect and fix N+1 SELECT](Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf)**<br><br>
 
-
 ### Project examples
 :point_right: &nbsp;**[Maven performance](https://github.com/quick-perf/maven-test-bench)**<br><br>
 :point_right: &nbsp;**[Spring Boot - JUnit 4](https://github.com/quick-perf/quickperf-examples/tree/master/springboot-junit4)**<br><br>
