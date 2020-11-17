@@ -69,9 +69,7 @@ Second, [transform the test into a QuickPerf test with JUnit 5](JUnit-5#quickper
 
 # JVM annotations
 
-After applying the JUnit 4 or the JUnit 5 configuration below, you can use the [JVM](JVM-annotations) annotations, [*except the JVM profiling annotations*](JVM-annotations#Profile-or-check-your-JVM).
-
-To use these last ones, please read [this](JVM-annotations#profile-or-check-your-jvm).
+After applying the JUnit 4 or the JUnit 5 configuration below, you can use the [JVM](JVM-annotations) annotations, [*except the JVM profiling annotations*](JVM-annotations#Profile-or-check-your-JVM). To use the last ones, please read [this](JVM-annotations#profile-or-check-your-jvm).
 
 _QuickPerf executes annotations after the loading of the SpringContext._ For example, if you use [ProfileJvm](JVM-annotations#Profile-or-check-your-JVM) annotation, QuickPerf will not profile the Spring context loading.
 
