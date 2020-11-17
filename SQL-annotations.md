@@ -82,6 +82,11 @@ We recommend to configure the following SQL global annotations:
 
 A _SqlAnnotationBuilder_ class is available to configure SQL global annotations easily.
 
+
+### :mag_right: Java code of recommended SQL global annotations
+
+⚠ The class implementing `SpecifiableGlobalAnnotations` has to be in the `org.quickperf package`.*
+
 ```java
 package org.quickperf;
 
@@ -95,9 +100,11 @@ import static org.quickperf.sql.annotation.SqlAnnotationBuilder.*;
 
 
 public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
+
     public Collection<Annotation> specifyAnnotationsAppliedOnEachTest() {
 
         return Arrays.asList(
+
                 // Can reveal some N+1 selects
                 // https://blog.jooq.org/2017/12/18/the-cost-of-jdbc-server-roundtrips/
                 disableSameSelectTypesWithDifferentParams()
@@ -113,16 +120,18 @@ public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
                 , disableSameSelects()
 
                 // Not relevant with an in-memory database used for testing purpose
-                , expectMaxQueryExecutionTime( 30, TimeUnit.MILLISECONDS)
+                , expectMaxQueryExecutionTime( 30)
+
+                , disableStatements()
+
+                , disableQueriesWithoutBindParameters()
 
         );
 
     }
+
 }
 ```
-
-⚠ The class implementing `SpecifiableGlobalAnnotations` has to be in the `org.quickperf package`.*
-
 
 ## Cancel the behavior of global annotations at the method level
 
