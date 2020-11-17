@@ -1,6 +1,6 @@
-QuickPerf is a testing library for Java to quickly evaluate and improve some performance-related properties (*heap allocation*, *JDBC roundtrips*, *...* )
+QuickPerf is a testing library for Java to quickly evaluate and improve some performance-related properties (_heap allocation_, _JDBC roundtrips_, ... )
 * Provide annotations => Quick and easy to use
-* SQL suggestions (Hibernate, Spring, ...) and JVM profiling helping to improve some properties-related
+* SQL suggestions (_Hibernate_, _Spring_, _..._) and JVM profiling helping to improve some performance-related properties
 * Non-regression tests on some performance-related properties
 * Work with JUnit 4, JUnit 5, TestNG, Spring, Hibernate, ...
 * Encounter a perf issue? You found the root cause? N+1 select? High memory allocation?
