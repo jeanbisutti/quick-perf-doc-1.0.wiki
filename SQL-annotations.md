@@ -135,7 +135,7 @@ public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
 
 ## Cancel the behavior of global annotations at the method level
 
-In some specific cases, you may want to disable dôme global annotations.
+In some specific cases, you may want to disable some global annotations.
 
 You can use the following annotations to disable the [recommended global annotations](#Configure-global-annotations) for some test methods: 
 
