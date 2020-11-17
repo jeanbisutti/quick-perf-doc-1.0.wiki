@@ -46,13 +46,14 @@ QuickPerf works with a JDK 1.7+.<br>
 ## Configure
 <table>
  <tr>
+    <td align="center"><h3><a href="./Spring">Spring</a></h3></td>
     <td align="center"><h3><a href="./JUnit-4">JUnit 4</a></h3></td>
     <td align="center"><h3><a href="./JUnit-5">JUnit 5</a></h3></td>
     <td align="center"><h3><a href="./TestNG">TestNG</a></h3></td>
-    <td align="center"><h3><a href="./Have-clickable-links-in-your-IDE">Clickable links<br />in your IDE</a></h3></td>
+    
  </tr>
  <tr>
-    <td align="center"><h3><a href="./Spring">Spring</a></h3></td>
+    <td align="center"><h3><a href="./Have-clickable-links-in-your-IDE">Clickable links<br />in your IDE</a></h3></td>
     <td align="center"><h3><a href="https://github.com/quick-perf/quickperf-examples#micronaut">Micronaut</h3> <i><b>Preview</b></i></a></td>
     <td align="center"><h3><a href="https://github.com/quick-perf/quickperf-examples#quarkus">Quarkus</h3> <i><b>Preview</b></i></a></td>
  </tr>
