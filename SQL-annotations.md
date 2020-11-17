@@ -67,7 +67,7 @@ For example, QuickPerf displays the following message when an N+1 select is pres
 
 ## Configure global annotations
 
-You may want to quickly promote performance without adding some SQL annotations on each test method. Or, let's suppose that you add QuickPerf to an application having automatic tests. 
+You may want to quickly promote performance without adding some SQL annotations on each test method. Or let's suppose that you add QuickPerf to an application having automatic tests. 
 
 Annotations with a [*global scope*](QuickPerf#annotation-scopes), also called *global annotations*, apply to each test. Configuring SQL global annotations can allow you to detect and fix some performance-sensitive properties promptly.
 
