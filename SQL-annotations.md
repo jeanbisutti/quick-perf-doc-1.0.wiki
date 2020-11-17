@@ -6,6 +6,8 @@
 
 [Guidelines to use the SQL annotations](#Guidelines-to-use-the-SQL-annotations)
 
+[Testcontainers](#Testcontainers)
+
 [Available SQL annotations](#Available-SQL-annotations)<br>
 
 # How to promote performance with SQL annotations?
@@ -173,13 +175,12 @@ Among all the SQL annotations, we suggest using the following ones on the test m
 |[@ExpectUpdate](./@ExpectUpdate)                              | UPDATE number               |
 |[@ExpectDelete](./@ExpectDelete)                              | DELETE number               |
 
-## Test early, test often
+# Testcontainers
+[Testcontainers](https://www.testcontainers.org/) is useful to write tests with the same type of database used in production.
 
-_Documentation under progress_
+QuickPerf can work with Testcontainers.
 
-![](https://github.com/quick-perf/doc/blob/master/doc/images/Execution-time.jpg)
-
-[Testcontainers](https://www.testcontainers.org) / QuickPerf examples:
+Project examples combining Testcontainers and QuickPerf:
 * [Spring Boot / Testcontainers / QuickPerf](https://github.com/quick-perf/quickperf-examples/tree/master/tc-springboot-junit5)
 * [Hibernate / Testcontainers / QuickPerf](https://github.com/quick-perf/quickperf-examples/tree/master/tc-hibernate-junit5)
 
