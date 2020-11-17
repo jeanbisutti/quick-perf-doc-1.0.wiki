@@ -161,7 +161,10 @@ We can detect N+1 select by adding ***[@ExpectSelect](./@ExpectSelect) annotatio
 
 ## Configure @DisableSameSelectTypesWithDifferentParamValues annotation with a global scope
 
-The outcome of an N+1 select is to have the same SELECT statements with different values. We can systematically detect this by configuring ***@DisableSameSelectTypesWithDifferentParamValues annotation with a [global scope](QuickPerf#annotation-scopes)***. In the previous examples, the N+1 select outcome was to have additional SELECT statements on Team table. These additional SELECT statements are the same apart from the id value of the Team table.
+The outcome of an N+1 select may be to get the same SELECT statements with different values. In the previous examples, the N+1 select outcome was to have additional SELECT statements on Team table. These additional SELECT statements are the same apart from the id value of the Team table.
+
+
+We can systematically detect this pattern by configuring ***@DisableSameSelectTypesWithDifferentParamValues annotation with a [global scope](QuickPerf#annotation-scopes)***.
 
 *Configuration of global annotation: this class has to be in org.org.quickperf package*
 ```java
