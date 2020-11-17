@@ -71,15 +71,15 @@ Let's suppose that we add QuickPerf to an application having automatic tests. Co
 
 We recommend to configure the following SQL global annotations:
 
-|Annotation                                                                                |Short description                                              |
-| -----------------------------------------------------------------------------------------|---------------------------------------------------------------|
+|Annotation                                                                                          |Short description                                              |
+| ---------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
 |[@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)| Disable same SELECT statements with different parameter values => **_N+1 select detection_**|
-|[@ExpectJdbcBatching](./@ExpectJdbcBatching)                                              | JDBC batching is enabled                                      |
-|[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)                            | Max query execution time                                      |
-|[@DisableStatements](./@DisableStatements)                                     | Disables java.sql.Statement            |
-|[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters) | Disables queries without bind variables|
-|[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                      | Disable like with leading wildcard                            |
-|[@DisableSameSelects](./@DisableSameSelects)                                  | Disable the same SELECT statements                    |
+|[@ExpectJdbcBatching](./@ExpectJdbcBatching)                                                        | JDBC batching is enabled                                      |
+|[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)                                      | Max query execution time                                      |
+|[@DisableStatements](./@DisableStatements)                                                          | Disables java.sql.Statement                                   |
+|[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters)                      | Disables queries without bind variables                       |
+|[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                                | Disable like with leading wildcard                            |
+|[@DisableSameSelects](./@DisableSameSelects)                                                        | Disable the same SELECT statements                            |
 
 A _SqlAnnotationBuilder_ class allow you to configure SQL global annotations easily.
 
