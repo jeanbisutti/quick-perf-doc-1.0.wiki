@@ -151,7 +151,7 @@ In some specific cases, you may want to disable some global annotations. You can
 ### Temporarily disable the global annotations
 Suppose you are developing a new feature, perhaps with the help of *Test-Driven Development (TDD)*. The test may fail because the business property does not work. 
 The test may also fail because of failing performance-related properties. 
-We think it is easier to focus on the business behavior (the functional property) and, after to work on performance-related properties, to do one step at a time.
+We think it is easier to focus on the business behavior (the functional property) and, after that to work on performance-related properties, to do one step at a time.
 You can _temporarily_ disable QuickPerf global annotations by applying [@FunctionalIteration](core-annotations#disablequickperf), or [@DisableQuickPerf](core-annotations#disablequickperf), or [@DisableGlobalAnnotations](core-annotations#disableglobalannotations) at the method level.
 
 ## Apply SQL annotations on test methods
