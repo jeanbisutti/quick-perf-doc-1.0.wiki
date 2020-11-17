@@ -14,7 +14,7 @@
 :point_right: &nbsp;**[Spring](Spring)**
 
 ### **How to**
-:point_right: &nbsp;**[Detect and fix N+1 SELECT](Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf)**<br><br>
+:point_right: &nbsp;**[Detect and fix N+1 SELECT](Easily-detect-and-fix-N-plus-One-SELECT-with-QuickPerf)**
 
 ### Project examples
 :point_right: &nbsp;**[Maven performance](https://github.com/quick-perf/maven-test-bench)**<br><br>
