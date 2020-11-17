@@ -30,7 +30,7 @@ To promote performance at the beginning of application development, we can
 ⚠️ *Do little configuration described in [**Quickstart**](#Quickstart) before using SQL annotations.*
 
 # Quickstart
-## Add configuration 
+## Configure QuickPerf for SQL annotations
 
 :point_right: &nbsp;[**Spring (JUnit 4, JUnit 5)**](Spring)   &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; :point_right: [**JUnit 4**](JUnit-4)
 
@@ -40,7 +40,8 @@ To promote performance at the beginning of application development, we can
 
 ## Check the configuration
 You can add an annotation on a test method to make it fail. For example, add @ExpectSelect(0) on a test method that is supposed to send one or several selects to the database.
-## Use SQL annotations
+
+## Annotation scopes
 You can use SQL annotations with a [global scope](#configure-global-annotations), a class scope, or a [method scope](#apply-sql-annotations-on-test-methods).
 
 ## Automatic framework detection
