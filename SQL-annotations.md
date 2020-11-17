@@ -178,7 +178,6 @@ You can also use [@DisplayAppliedAnnotations](Core-annotations#DisplayAppliedAnn
 
 [Test early, test often](#test-early-test-often)<br>
 
-[Use SQL annotations and TDD to promote performance and scalability](Use-SQL-annotations-and-TDD-to-promote-performance-and-scalability)
 
 ## Configure global annotations
 
