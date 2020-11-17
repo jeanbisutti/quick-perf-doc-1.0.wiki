@@ -38,18 +38,6 @@ To promote performance at the beginning of application development, we can
 
 :point_right: &nbsp;[**Quarkus** &nbsp; *Preview/Example*](https://github.com/quick-perf/quickperf-examples/tree/master/quarkus) &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp;:point_right: [**TestNG example**](https://github.com/quick-perf/quickperf-examples/tree/master/jvm-testng)
 
-:point_right: [**JUnit 4**](JUnit-4)
-
-:point_right: [**JUnit 5 example**](https://github.com/quick-perf/quickperf-examples/tree/master/hibernate-junit5) 
-
-:point_right: [**TestNG example**](https://github.com/quick-perf/quickperf-examples/tree/master/jvm-testng)
-
-
-:point_right: &nbsp;[**Spring (JUnit 4, JUnit 5)**](Spring)   &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; :point_right: [**JUnit 4**](JUnit-4) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; :point_right: [**JUnit 5 example**](https://github.com/quick-perf/quickperf-examples/tree/master/hibernate-junit5) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; :point_right: [**TestNG example**](https://github.com/quick-perf/quickperf-examples/tree/master/jvm-testng)
-
-:point_right: &nbsp;[**Micronaut** &nbsp; ***Preview/Example***](https://github.com/quick-perf/quickperf-examples#micronaut)  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; :point_right: &nbsp;[**Quarkus** &nbsp; ***Preview/Example***](https://github.com/quick-perf/quickperf-examples/tree/master/quarkus)
-
-
 ## Check the configuration
 You can add an annotation on a test method to make it fail. For example, add @ExpectSelect(0) on a test method that is supposed to send one or several selects to the database.
 ## Use SQL annotations
