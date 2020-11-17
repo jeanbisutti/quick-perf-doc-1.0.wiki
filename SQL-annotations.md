@@ -97,7 +97,6 @@ import java.util.Collection;
 
 import static org.quickperf.sql.annotation.SqlAnnotationBuilder.*;
 
-
 public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
 
     public Collection<Annotation> specifyAnnotationsAppliedOnEachTest() {
@@ -108,22 +107,22 @@ public class QuickPerfConfiguration implements SpecifiableGlobalAnnotations {
                 // https://blog.jooq.org/2017/12/18/the-cost-of-jdbc-server-roundtrips/
                 disableSameSelectTypesWithDifferentParamValues()
 
-                // Sometimes, JDBC batching can be disabled:
+                // Sometimes, JDBC batching can be disabled with Hibernate:
                 // https://abramsm.wordpress.com/2008/04/23/hibernate-batch-processing-why-you-may-not-be-using-it-even-if-you-think-you-are/
                 // https://stackoverflow.com/questions/27697810/hibernate-disabled-insert-batching-when-using-an-identity-identifier
-               , expectJdbcBatching()
+              , expectJdbcBatching()
 
                 // https://use-the-index-luke.com/sql/where-clause/searching-for-ranges/like-performance-tuning
-               , disableLikeWithLeadingWildcard()
+              , disableLikeWithLeadingWildcard()
 
-                , disableSameSelects()
+              , disableSameSelects()
 
                 // Not relevant with an in-memory database used for testing purpose
-                , expectMaxQueryExecutionTime( 30)
+              , expectMaxQueryExecutionTime( 30)
 
-                , disableStatements()
+              , disableStatements()
 
-                , disableQueriesWithoutBindParameters()
+              , disableQueriesWithoutBindParameters()
 
         );
 
