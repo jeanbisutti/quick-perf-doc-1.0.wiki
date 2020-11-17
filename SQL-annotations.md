@@ -76,10 +76,12 @@ We recommend to configure the following SQL global annotations:
 |[@DisableSameSelectTypesWithDifferentParamValues](./@DisableSameSelectTypesWithDifferentParamValues)| Disable same SELECT statements with different parameter values => **_N+1 select detection_**|
 |[@ExpectJdbcBatching](./@ExpectJdbcBatching)                                              | JDBC batching is enabled                                      |
 |[@ExpectMaxQueryExecutionTime](./@ExpectMaxQueryExecutionTime)                            | Max query execution time                                      |
+|[@DisableStatements](./@DisableStatements)                                     | Disables java.sql.Statement            |
+|[@DisableQueriesWithoutBindParameters](./@DisableQueriesWithoutBindParameters) | Disables queries without bind variables|
 |[@DisableLikeWithLeadingWildcard](./@DisableLikeWithLeadingWildcard)                      | Disable like with leading wildcard                            |
 |[@DisableSameSelects](./@DisableSameSelects)                                  | Disable the same SELECT statements                    |
 
-A _SqlAnnotationBuilder_ class is available to configure SQL global annotations easily.
+A _SqlAnnotationBuilder_ class allow you to configure SQL global annotations easily.
 
 
 ### :mag_right: Java code of recommended SQL global annotations
