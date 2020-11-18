@@ -180,7 +180,7 @@ Among all the SQL annotations, we suggest using the following ones on the test m
 
 QuickPerf can work with Testcontainers.
 
-Several roject examples combining Testcontainers and QuickPerf are available [here](https://github.com/quick-perf/quickperf-examples#testcontainers
+Several project examples combining Testcontainers and QuickPerf are available [here](https://github.com/quick-perf/quickperf-examples#testcontainers
 ).
 
 # Available SQL annotations
