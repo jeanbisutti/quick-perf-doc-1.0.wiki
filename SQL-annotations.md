@@ -180,9 +180,8 @@ Among all the SQL annotations, we suggest using the following ones on the test m
 
 QuickPerf can work with Testcontainers.
 
-Project examples combining Testcontainers and QuickPerf:
-* [Spring Boot / Testcontainers / QuickPerf](https://github.com/quick-perf/quickperf-examples/tree/master/tc-springboot-junit5)
-* [Hibernate / Testcontainers / QuickPerf](https://github.com/quick-perf/quickperf-examples/tree/master/tc-hibernate-junit5)
+Several roject examples combining Testcontainers and QuickPerf are available [here](https://github.com/quick-perf/quickperf-examples#testcontainers
+).
 
 # Available SQL annotations
 
