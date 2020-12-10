@@ -1,5 +1,5 @@
 
-# 🚀 New features and improvements
+# 🚀 Improvements
 
 ## General
 * [Add configurable verbosity of the annotation display](./Limit-console-verbosity) [*@kanedafromparis*](https://github.com/kanedafromparis) (idea) & [*@FTarfasse*](https://github.com/FTarfasse) (implementation)
