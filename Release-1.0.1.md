@@ -91,16 +91,6 @@ These dependencies are also moved to `org.quickperf.jvm.jfr.annotation` package.
 # 👍 Contributors
 [@jeanbisutti](https://github.com/jeanbisutti) <br>
 
-[@FTarfasse](https://github.com/FTarfasse) <br>
-
-[@hboutemy](https://github.com/hboutemy) <br>
-
-[@kanedafromparis](https://github.com/kanedafromparis) <br>
-
 [@loicmathieu](https://github.com/loicmathieu) <br>
 
-[@MohamedKaraga](https://github.com/MohamedKaraga) <br>
-
-[@MrSnix](https://github.com/MrSnix) <br>
-
-[@navkumar258](https://github.com/navkumar258)
+[@archyoshi](https://github.com/archyoshi)
