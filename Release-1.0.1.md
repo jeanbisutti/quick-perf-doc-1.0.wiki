@@ -59,6 +59,8 @@
 * Fix ClassCastException when execute method is called on Statement [*@jeanbisutti*](https://github.com/jeanbisutti) 
 * With a Spring application SQL requests might not be intercepted _(bug found with https://github.com/jeanbisutti/tutorials/tree/master/jhipster/jhipster-microservice/dealer-app_) [*@jeanbisutti*](https://github.com/jeanbisutti) 
 
+# 🚧 Build & CI
+
 # 👍 Contributors
 [@jeanbisutti](https://github.com/jeanbisutti) <br>
 
