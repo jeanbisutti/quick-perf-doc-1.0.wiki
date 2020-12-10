@@ -59,35 +59,6 @@
 * Fix ClassCastException when execute method is called on Statement [*@jeanbisutti*](https://github.com/jeanbisutti) 
 * With a Spring application SQL requests might not be intercepted _(bug found with https://github.com/jeanbisutti/tutorials/tree/master/jhipster/jhipster-microservice/dealer-app_) [*@jeanbisutti*](https://github.com/jeanbisutti) 
 
-#  ⚠️ Breaking changes
-## Core
-* Remove microSeconds and nanoSeconds elements from ExpectMaxExecutionTime annotation [*@loicmathieu*](https://github.com/loicmathieu) & [*@jeanbisutti*](https://github.com/jeanbisutti) 
-
-## JVM
-* To be able to use the ProfileJvm and ExpectNoJvmIssue annotations, the following dependency has to be added:
-```xml
-<dependency>
-   <groupId>org.quickperf</groupId>
-   <artifactId>quick-perf-jfr-annotations</artifactId>
-   <version>1.0.0</version>
-   <scope>test</scope>
-</dependency>
-```
-These dependencies are also moved to `org.quickperf.jvm.jfr.annotation` package. 
-
-## SQL
-* `SqlAnnotationBuilder.disableSameSelectTypesWithDifferentParams()` renamed  `SqlAnnotationBuilder.disableSameSelectTypesWithDifferentParamValues()` [*@jeanbisutti*](https://github.com/jeanbisutti)
-* Set default value from zero to one for ExpectSelect, ExpectInsert, ExpectUpdate, ExpectDelete, ExpectUpdatedColumn, and ExpectSelectedColumn annotations [*@jeanbisutti*](https://github.com/jeanbisutti)
-* DisableExactlySameSelects annotation renamed DisableSameSelects and EnableExactlySameSelects annotation renamed EnableSameSelects [*@jeanbisutti*](https://github.com/jeanbisutti)
-* Remove DisableCrossJoin and EnableCrossJoin annotations because modern databases replace the cross join [*@jeanbisutti*](https://github.com/jeanbisutti)
-* For ExpectMaxQueryExecutionTime annotation, the `value` and `unit` elements are replaced with a `thresholdInMilliSeconds` element. [See this commit](https://github.com/quick-perf/quickperf/commit/bbb561bd1eeeeab228e12688b14a571bfd9592b9)
-
-## JUnit 4
-* JUnit 4 dependency has now to be provided [*@jeanbisutti*](https://github.com/jeanbisutti) 
-
-## JUnit 5
-* `junit-jupiter-engine` and `junit-platform-launcher` dependencies have now to be provided  [*@jeanbisutti*](https://github.com/jeanbisutti) & [*@loicmathieu*](https://github.com/loicmathieu)
-
 # 👍 Contributors
 [@jeanbisutti](https://github.com/jeanbisutti) <br>
 
