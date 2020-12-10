@@ -62,8 +62,9 @@
 # 🚧 Build & CI
 
 # 👍 Contributors
+
+[@archyoshi](https://github.com/archyoshi) <br>
+
 [@jeanbisutti](https://github.com/jeanbisutti) <br>
 
-[@loicmathieu](https://github.com/loicmathieu) <br>
-
-[@archyoshi](https://github.com/archyoshi)
+[@loicmathieu](https://github.com/loicmathieu)
