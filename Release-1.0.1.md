@@ -5,19 +5,22 @@
 * Fix wording: _performance property_ => _performance-related property_ [*@jeanbisutti*](https://github.com/jeanbisutti)
  
 ## JUnit 5
-* [QuickPerf extension can now be automatically registered](JUnit-5#automatically-register-quickperf-extension) [*@jeanbisutti*](https://github.com/jeanbisutti)
-* [Add support for dynamic tests](JUnit-5#dynamic-tests) [*@loicmathieu*](https://github.com/loicmathieu) 
+* Support [Test Templates](https://junit.org/junit5/docs/current/user-guide/#writing-tests-test-templates). QuickPerf now works with _@ParameterizedTest_ and _@RepeatedTest_ [*@loicmathieu*](https://github.com/loicmathieu) 
 
 # 🐛 Bug fixes
 
+## JUnit 4 & Spring
+* QuickPerfSpringRunner did not call the Spring TestExecutionListener instances before the test method execution. [Fixed bug example](https://github.com/quick-perf/quickperf/pull/134)  [*@jeanbisutti*](https://github.com/jeanbisutti)
 
+* QuickPerfSpringRunner did not call the Spring TestExecutionListener instances after the test method execution. [Fixed bug example](https://github.com/quick-perf/quickperf/pull/135)
+ [*@jeanbisutti*](https://github.com/jeanbisutti)
 
 ## SQL
 * DisableQueriesWithoutBindParameters annotation should not detect the join as unbind parameter [*@archyoshi*](https://github.com/archyoshi)
 
 # 🚧 Build & CI
-* Bump Testcontainers fixing a macOS building issue: testcontainers/testcontainers-java#3166 [*@jeanbisutti*](https://github.com/jeanbisutti) 
 * Replace Travis CI with GitHub Actions [*@jeanbisutti*](https://github.com/jeanbisutti) 
+* Bump Testcontainers fixing a [macOS issue](testcontainers/testcontainers-java#3166) [*@jeanbisutti*](https://github.com/jeanbisutti) 
 * Execute Testcontainers tests in the CI [*@jeanbisutti*](https://github.com/jeanbisutti) 
 
 # 👍 Contributors
