@@ -10,7 +10,7 @@
 # 🐛 Bug fixes
 
 ## JUnit 4 & Spring
-* QuickPerfSpringRunner did not call the Spring TestExecutionListener instances _before _the test method execution. [Fixed bug example](https://github.com/quick-perf/quickperf/pull/134)  [*@jeanbisutti*](https://github.com/jeanbisutti)
+* QuickPerfSpringRunner did not call the Spring TestExecutionListener instances _before_ the test method execution. [Fixed bug example](https://github.com/quick-perf/quickperf/pull/134)  [*@jeanbisutti*](https://github.com/jeanbisutti)
 
 * QuickPerfSpringRunner did not call the Spring TestExecutionListener instances _after_ the test method execution. [Fixed bug example](https://github.com/quick-perf/quickperf/pull/135)
  [*@jeanbisutti*](https://github.com/jeanbisutti)
