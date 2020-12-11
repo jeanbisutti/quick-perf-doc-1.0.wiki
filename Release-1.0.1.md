@@ -19,7 +19,7 @@
 * @DisableQueriesWithoutBindParameters should not detect the join as unbind parameter [*@archyoshi*](https://github.com/archyoshi)
 
 # 🚧 Build & CI
-* Replace _Travis CI_ with _GitHub Actions_ [*@jeanbisutti*](https://github.com/jeanbisutti) 
+* Replace Travis CI with GitHub Actions [*@jeanbisutti*](https://github.com/jeanbisutti) 
 
 * Bump Testcontainers fixing a [macOS issue](testcontainers/testcontainers-java#3166) [*@jeanbisutti*](https://github.com/jeanbisutti) 
 
