@@ -20,7 +20,9 @@
 
 # 🚧 Build & CI
 * Replace Travis CI with GitHub Actions [*@jeanbisutti*](https://github.com/jeanbisutti) 
+
 * Bump Testcontainers fixing a [macOS issue](testcontainers/testcontainers-java#3166) [*@jeanbisutti*](https://github.com/jeanbisutti) 
+
 * Execute Testcontainers tests in the CI [*@jeanbisutti*](https://github.com/jeanbisutti) 
 
 # 👍 Contributors
