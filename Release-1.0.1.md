@@ -16,7 +16,7 @@
  [*@jeanbisutti*](https://github.com/jeanbisutti)
 
 ## SQL
-* DisableQueriesWithoutBindParameters annotation should not detect the join as unbind parameter [*@archyoshi*](https://github.com/archyoshi)
+* @DisableQueriesWithoutBindParameters should not detect the join as unbind parameter [*@archyoshi*](https://github.com/archyoshi)
 
 # 🚧 Build & CI
 * Replace Travis CI with GitHub Actions [*@jeanbisutti*](https://github.com/jeanbisutti) 
