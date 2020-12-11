@@ -16,14 +16,14 @@
  [*@jeanbisutti*](https://github.com/jeanbisutti)
 
 ## SQL
-* @DisableQueriesWithoutBindParameters should not detect the join as unbind parameter [*@archyoshi*](https://github.com/archyoshi)
+* _@DisableQueriesWithoutBindParameters_ should not detect the join as unbind parameter [*@archyoshi*](https://github.com/archyoshi)
 
 # 🚧 Build & CI
-* Replace Travis CI with GitHub Actions [*@jeanbisutti*](https://github.com/jeanbisutti) 
+* Replace _Travis CI_ with _GitHub Actions_ [*@jeanbisutti*](https://github.com/jeanbisutti) 
 
-* Bump Testcontainers fixing a [macOS issue](testcontainers/testcontainers-java#3166) [*@jeanbisutti*](https://github.com/jeanbisutti) 
+* Bump _Testcontainers_ fixing a [macOS issue](testcontainers/testcontainers-java#3166) [*@jeanbisutti*](https://github.com/jeanbisutti) 
 
-* Execute Testcontainers tests in the CI [*@jeanbisutti*](https://github.com/jeanbisutti) 
+* Execute _Testcontainers_ tests in the CI [*@jeanbisutti*](https://github.com/jeanbisutti) 
 
 # 👍 Contributors
 
