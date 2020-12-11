@@ -5,7 +5,7 @@
 * Fix wording on the console: _performance property_ => _performance-related property_ [*@jeanbisutti*](https://github.com/jeanbisutti)
  
 ## JUnit 5
-* Support [Test Templates](https://junit.org/junit5/docs/current/user-guide/#writing-tests-test-templates). QuickPerf now works with _@ParameterizedTest_ and _@RepeatedTest_ [*@loicmathieu*](https://github.com/loicmathieu) 
+* Support [Test Templates](https://junit.org/junit5/docs/current/user-guide/#writing-tests-test-templates). QuickPerf now works with @ParameterizedTest and @RepeatedTest [*@loicmathieu*](https://github.com/loicmathieu) 
 
 # 🐛 Bug fixes
 
@@ -16,7 +16,7 @@
  [*@jeanbisutti*](https://github.com/jeanbisutti)
 
 ## SQL
-* _@DisableQueriesWithoutBindParameters_ should not detect the join as unbind parameter [*@archyoshi*](https://github.com/archyoshi)
+* @DisableQueriesWithoutBindParameters should not detect the join as unbind parameter [*@archyoshi*](https://github.com/archyoshi)
 
 # 🚧 Build & CI
 * Replace _Travis CI_ with _GitHub Actions_ [*@jeanbisutti*](https://github.com/jeanbisutti) 
